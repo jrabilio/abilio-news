@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-03</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-03</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">Bloomberg Línea</div><h2><a href="https://www.bloomberglinea.com.br/negocios/patria-adquire-ativos-da-unitedhealth-no-chile-e-na-colombia-em-negocio-de-us-1-bilhao/">Patria adquire ativos da UnitedHealth no Chile e na Colômbia em negócio de US$ 1 bilhão</a></h2><p class="resumo">A gestora Patria Investments concluiu, na quarta-feira (2), a aquisição dos negócios de saúde da UnitedHealth Group no Chile e na Colômbia, em transação avaliada em cerca de US$ 1 bilhão — o maior investimento em private equity já feito pela Patria. O negócio, financiado principalmente com capital próprio, dá à gestora o controle da Banmédica, plataforma de saúde com seguros, hospitais e clínicas nos dois países, à medida que a seguradora americana se retira da América do Sul.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Ibovespa</div><div class="valor">172.625</div><div class="var down">▼ -1.15%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.401</div><div class="var down">▼ -0.04%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">24.689</div><div class="var down">▼ -0.45%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">Bloomberg Línea</div><h3><a href="https://www.bloomberglinea.com.br/mercados/kapitalo-monta-posicao-comprada-em-brasil-e-ve-trabuco-como-melhor-nome-possivel/">Kapitalo monta posição comprada em Brasil e vê Trabuco como melhor nome possível</a></h3><p class="resumo">A gestora Kapitalo montou posição comprada em ativos brasileiros e avalia que a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda é o melhor desfecho possível para o mercado neste momento. A gestora destaca o cenário fiscal e político como principais vetores da aposta.</p></article><article class="item"><div class="eyebrow fonte">InfoMoney</div><h3><a href="https://www.infomoney.com.br/mercados/vibra-aprova-r105-bi-em-dividendos-em-duas-parcelas/">Vibra aprova R$ 1,05 bi em dividendos em duas parcelas</a></h3><p class="resumo">A Vibra Energia (VBBR3) anunciou pagamento de dividendos de R$ 1,05 bilhão, equivalente a R$ 0,8775 por ação. O pagamento será feito em duas parcelas iguais de R$ 525 milhões, em 15 de março e 15 de junho de 2027. Os valores por ação são estimados e podem ser ajustados por eventual negociação de ações em tesouraria.</p></article><h2 class="secao">Captação de Recursos</h2><article class="item"><div class="eyebrow fonte">Baguete</div><h3><a href="https://www.baguete.com.br/noticias/khal-capta-r-10-milhoes-para-agentes">Khal capta R$ 10 milhões para agentes de IA de atendimento</a></h3><p class="resumo">A Khal, startup de tecnologia agêntica para atendimento, vendas e retenção de clientes, captou R$ 10 milhões em rodada seed liderada pela gestora Big Bets, com participação de Vivo Ventures, Norte Ventures e Valutia. A empresa, fundada em 2022, foi desenvolvida pela Namastex Labs e é comandada por Antônio Gouvea, cofundador da fintech agro Gira (vendida ao Santander em 2021).</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">Startups.com.br (via Financial Times)</div><h3><a href="https://startups.com.br/negocios/inteligencia-artificial/apos-ipo-da-anthropic-openai-enfrenta-dificuldades-para-captar-us-20b/">Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20 bi</a></h3><p class="resumo">A OpenAI enfrenta dificuldade para concluir uma rodada de investimentos de até US$ 20 bilhões, em meio a preocupações de investidores com sua avaliação de mercado. Segundo o Financial Times, a empresa já reduziu o valor pretendido e o valuation desejado, mas ainda não completou a captação. A pressão aumentou após a rival Anthropic levantar mais de US$ 100 bilhões em seu IPO no mês anterior, o maior da história.</p></article><article class="item"><div class="eyebrow fonte">Startups.com.br</div><h3><a href="https://startups.com.br/negocios/inteligencia-artificial/maioria-das-empresas-ja-tem-agentes-mas-nao-os-monitora-mostra-pesquisa/">Dois terços das empresas brasileiras já têm agentes de IA, mas poucas sabem quem os controla</a></h3><p class="resumo">Dados preliminares da quarta edição do Digital Transformation Index (DXi), estudo da Insi em parceria com a Fundação Dom Cabral, mostram que dois terços das empresas brasileiras já têm agentes de IA em produção, mas apenas uma em cada cinco sabe dizer quem autoriza, monitora e interrompe esses sistemas. O levantamento foi apresentado na terça-feira (1º), durante o AI Day, no Instituto Caldeira, em Porto Alegre.</p></article><h2 class="secao">ESG &amp; Sustentabilidade</h2><article class="item"><div class="eyebrow fonte">NeoFeed</div><h3><a href="https://neofeed.com.br/negocios/primeira-rodada-do-leilao-de-baterias-vira-maratona-e-soma-r-149-bilhoes-em-projetos/">Leilão de baterias soma R$ 14,9 bilhões em projetos em primeira rodada maratônica</a></h3><p class="resumo">Após quase dez horas de leilão, com uma suspensão a pedido dos participantes, EDF, Neoenergia e CPFL foram selecionadas na primeira rodada do leilão de baterias, totalizando R$ 14,9 bilhões em investimentos para 2,17 GW de potência. O certame, reservado a projetos com conteúdo nacional, atraiu 69 ofertas de 24 proponentes, com destaque para Bahia, Minas Gerais e Santa Catarina. O deságio de 53,58% em relação ao teto gera economia estimada de R$ 33,5 bilhões para o governo.</p></article><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/esg/fundo-amazonia-aprova-r-938-milhoes-para-combate-a-incendios-na-regiao/">Fundo Amazônia aprova R$ 93,8 milhões para combate a incêndios na região</a></h3><p class="resumo">O Fundo Amazônia aprovou novo aporte de R$ 93,8 milhões para fortalecer ações de prevenção e combate a incêndios florestais em 154 Unidades de Conservação federais da Amazônia Legal. O projeto, executado pelo ICMBio, prevê capacitação de 1.500 brigadistas e 150 servidores, reforço operacional e operações aéreas para proteger cerca de 68 milhões de hectares.</p></article><h2 class="secao">Lei Rouanet &amp; Incentivos Culturais</h2><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/esg/ambev-destina-r-59-milhoes-a-edital-com-foco-em-esporte-cultura-e-diversidade/">Ambev lança Edital Brasilidades 2027 com R$ 59 milhões para cultura e esporte</a></h3><p class="resumo">A Ambev abriu as inscrições, gratuitas, para a terceira edição do Edital Brasilidades, que prevê R$ 59 milhões em patrocínios a projetos culturais e esportivos por meio de mecanismos estaduais de incentivo fiscal. O edital contempla oito categorias, com foco especial na Copa do Mundo Feminina de 2027, e dá continuidade ao programa Cultura Preta, que destina ao menos 20% dos recursos efetivamente aportados a projetos de instituições majoritariamente negras. Inscrições abertas até 31 de agosto de 2027 ou esgotamento dos recursos.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">CNN Brasil</div><h3><a href="https://www.cnnbrasil.com.br/agro/comissao-aprova-orcamento-de-r-217-bi-para-ministerios-do-agro/">Comissão aprova orçamento de R$ 21,7 bi para ministérios do agro</a></h3><p class="resumo">A Comissão Mista de Orçamento do Congresso aprovou nesta quarta-feira (2) o relatório setorial para Mapa, MDA e MPA, com acréscimo de cerca de R$ 1,4 bilhão em emendas parlamentares frente ao projeto enviado pelo Executivo. Do total de emendas, R$ 1,25 bi foi para a Agricultura, R$ 157 mi para o Desenvolvimento Agrário e R$ 20 mi para a Pesca. Somados os três ministérios, o orçamento de 2027 teve acréscimo de 4,3% em relação a 2026, mas ainda precisa ser aprovado pelas duas Casas do Congresso.</p></article><article class="item"><div class="eyebrow fonte">CNN Brasil</div><h3><a href="https://www.cnnbrasil.com.br/agro/chinesa-dbnbc-lanca-soja/">Empresa chinesa lança nova semente de soja transgênica no Brasil</a></h3><p class="resumo">A DBNBC, empresa de biotecnologia do grupo chinês DBN, anunciou nesta quarta-feira (2) o lançamento no Brasil da Trillia, semente de soja transgênica resistente a herbicidas e insetos, reforçando a atuação da China no agronegócio brasileiro. A China, maior importadora de soja do mundo, comprou mais de 70% da oleaginosa exportada pelo Brasil em 2026. A Trillia deve chegar aos produtores na safra 2028/29 e disputará mercado com a alemã Bayer, líder em soja transgênica no país.</p></article>
+<footer><span>Radar Diário</span><span>2026-12-03</span></footer>
+</body></html>
