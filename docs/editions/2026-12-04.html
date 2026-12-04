@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-04</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-04</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">Valor Econômico</div><h2><a href="https://cafecomseudinheiro.com/p/cafe-com-seu-dinheiro-04-12-2026">Pacote fiscal tem recepção morna e mercado espera ajuste mais forte com Trabuco</a></h2><p class="resumo">O novo pacote fiscal do governo teve recepção morna a negativa na quinta-feira (3), segundo análise do colunista Alex Ribeiro, do Valor: a bolsa caiu e dólar e juros futuros subiram na abertura. Pela versão preliminar, cerca de metade dos ganhos estimados em R$ 80 bilhões iria para investimento público, e o plano prevê gatilhos para conter gastos da Previdência sem mudar acesso a benefícios nem o reajuste atrelado ao salário mínimo. O mercado espera que o futuro ministro da Fazenda, Luiz Carlos Trabuco, lidere medidas mais duradouras, o que aumenta a aposta em um ajuste mais forte só em janeiro e prolonga a incerteza sobre o corte de juros.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Ibovespa</div><div class="valor">170.703</div><div class="var down">▼ -1.11%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.406</div><div class="var up">▲ +0.06%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">24.773</div><div class="var up">▲ +0.34%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">Valor Econômico</div><h3><a href="https://cafecomseudinheiro.com/p/cafe-com-seu-dinheiro-04-12-2026">Pacote fiscal tem recepção morna e mercado espera ajuste mais forte com Trabuco</a></h3><p class="resumo">O novo pacote fiscal do governo teve recepção morna a negativa na quinta-feira (3), segundo análise do colunista Alex Ribeiro, do Valor: a bolsa caiu e dólar e juros futuros subiram na abertura. Pela versão preliminar, cerca de metade dos ganhos estimados em R$ 80 bilhões iria para investimento público, e o plano prevê gatilhos para conter gastos da Previdência sem mudar acesso a benefícios nem o reajuste atrelado ao salário mínimo. O mercado espera que o futuro ministro da Fazenda, Luiz Carlos Trabuco, lidere medidas mais duradouras, o que aumenta a aposta em um ajuste mais forte só em janeiro e prolonga a incerteza sobre o corte de juros.</p></article><article class="item"><div class="eyebrow fonte">Valor Econômico</div><h3><a href="https://cafecomseudinheiro.com/p/cafe-com-seu-dinheiro-04-12-2026#precos-alvo">Bancos cortam preços-alvo de 130 empresas da bolsa desde a eleição</a></h3><p class="resumo">Levantamento do Valor contou ao menos 130 cortes de preços-alvo de ações desde 25 de outubro, dia do segundo turno. As revisões embutem juros altos por mais tempo e um real mais desvalorizado. A indicação de Luiz Carlos Trabuco para a Fazenda melhorou o humor do mercado, mas não reverteu o movimento. O varejo está entre os setores mais expostos, e a Moody&#x27;s trabalha com Selic de 13% no fim de 2027.</p></article><article class="item"><div class="eyebrow fonte">Café com Seu Dinheiro (resumo de imprensa)</div><h3><a href="https://cafecomseudinheiro.com/p/cafe-com-seu-dinheiro-04-12-2026#petz-cobasi">Petz Cobasi não recebe propostas por 26 lojas exigidas pelo Cade</a></h3><p class="resumo">A Petz Cobasi não recebeu propostas pelas 26 lojas que deve vender como condição do Cade para a fusão das duas redes. Com isso, a venda dos ativos pode ficar para o segundo semestre de 2027, segundo o informe do dia.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">Malwarebytes</div><h3><a href="https://www.malwarebytes.com/pt-br/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found">Anthropic publica pesquisa sobre fragilidades na matemática de padrões de criptografia pós-quântica</a></h3><p class="resumo">A Anthropic publicou artigos sobre um modelo Claude ainda não lançado que encontrou uma nova forma de atacar a matemática por trás de dois padrões de criptografia pós-quântica, o ML-KEM e o ML-DSA. A própria empresa afirma que o método não pôde ser estendido para uma ameaça prática. Análises de mercado apontam que o Bitcoin usa criptografia de curva elíptica, e não os sistemas baseados em reticulados visados, e não há risco imediato.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">Revista Cultivar</div><h3><a href="https://revistacultivar.com.br/noticias/mercado-agricola-1-dez-2026">Plantio de soja chega a 92% da área e comercialização da nova safra já soma 41%</a></h3><p class="resumo">Segundo análise da Revista Cultivar de 1º de dezembro, o plantio de soja no Brasil chega a 92% da área prevista, contra média histórica de 85%, com área próxima de 50 milhões de hectares. A nova safra já tem 41% negociados antecipadamente, cerca de 75,9 milhões de toneladas. Em Chicago, as cotações ficam entre US$ 12,60 e US$ 12,80 por bushel, com a China comprando mais de 1,2 milhão de toneladas de soja americana em dois dias.</p></article><article class="item"><div class="eyebrow fonte">Revista Cultivar</div><h3><a href="https://revistacultivar.com.br/noticias/mercado-agricola-1-dez-2026#sorgo">Brasil pode ser o maior exportador mundial de sorgo em 2026</a></h3><p class="resumo">A Revista Cultivar projeta que o Brasil pode encerrar 2026 como maior exportador mundial de sorgo, com embarques acima de 3,2 milhões de toneladas. A produção americana pode ficar abaixo de 7 milhões de toneladas, ante 11,1 milhões na safra anterior. A área brasileira pode passar de 2,2 milhões de hectares para 2,5 a 2,8 milhões.</p></article>
+<footer><span>Radar Diário</span><span>2026-12-04</span></footer>
+</body></html>
