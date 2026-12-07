@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-07</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-07</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">Capital Aberto</div><h2><a href="https://capitalaberto.com.br/economia-e-financas/2026/12/bc-liquida-bmp-alvo-da-pf-em-caso-de-lavagem-de-r-25-bi">BC liquida duas empresas do grupo BMP após indiciamento do controlador</a></h2><p class="resumo">O Banco Central decretou na sexta-feira (4) a liquidação extrajudicial de duas instituições do grupo BMP, em São Paulo, por violações graves e reiteradas de deveres legais e regulatórios. A PF investiga a BMP por suposta facilitação de lavagem de dinheiro, e sete dirigentes foram indiciados. O BC afirma que o grupo representa 0,012% dos ativos do sistema financeiro; indiciamento não é condenação.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Dólar</div><div class="valor">R$ 5,71</div><div class="var up">▲ +0.40%</div></div><div class="tick"><div class="nome">Euro</div><div class="valor">R$ 6,17</div><div class="var up">▲ +0.65%</div></div><div class="tick"><div class="nome">Ibovespa</div><div class="valor">170.284</div><div class="var down">▼ -0.25%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.297</div><div class="var down">▼ -1.47%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">24.187</div><div class="var down">▼ -2.37%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">Capital Aberto</div><h3><a href="https://capitalaberto.com.br/economia-e-financas/2026/12/bc-liquida-bmp-alvo-da-pf-em-caso-de-lavagem-de-r-25-bi">BC liquida duas empresas do grupo BMP após indiciamento do controlador</a></h3><p class="resumo">O Banco Central decretou na sexta-feira (4) a liquidação extrajudicial de duas instituições do grupo BMP, em São Paulo, por violações graves e reiteradas de deveres legais e regulatórios. A PF investiga a BMP por suposta facilitação de lavagem de dinheiro, e sete dirigentes foram indiciados. O BC afirma que o grupo representa 0,012% dos ativos do sistema financeiro; indiciamento não é condenação.</p></article><h2 class="secao">Captação de Recursos</h2><article class="item"><div class="eyebrow fonte">Startups.com.br</div><h3><a href="https://startups.com.br/negocios/rodada-de-investimento/ozav-capta-r-18m-para-avancar-com-infraestrutura-para-cripto/">Ozav capta R$ 18 milhões para infraestrutura bancária com stablecoins</a></h3><p class="resumo">A startup brasileira Ozav fechou rodada de R$ 18 milhões liderada pela SaaSholic, com participação da Antler e de investidores-anjo. Os recursos vão acelerar a unidade de IA Ozav Labs e ampliar o programa de cartões de marca própria. Até 30 de novembro a plataforma liquidou R$ 534,9 milhões.</p></article><article class="item"><div class="eyebrow fonte">WPROO</div><h3><a href="https://wproo.com/2026/12/04/criadora-do-devin-capta-mais-de-us-3-bilhoes-e-vale-us-78-bilhoes/">Criadora do Devin capta mais de US$ 3 bilhões e vale US$ 78 bilhões</a></h3><p class="resumo">A Cognition, desenvolvedora do agente de programação Devin, anunciou nova rodada de mais de US$ 3 bilhões, avaliando a empresa em US$ 78 bilhões. O aporte teve Founders Fund, General Catalyst, Lightspeed, Khosla Ventures e Avenir entre os investidores.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">Congresso em Foco</div><h3><a href="https://congressoemfoco.com.br/noticia/132116/tcu-libera-parceria-entre-serpro-e-meetkai-para-criar-ia-soberana">TCU libera parceria entre Serpro e MeetKai para IA Soberana</a></h3><p class="resumo">O TCU revogou por unanimidade, em 2 de dezembro, a cautelar que travava a parceria entre o Serpro e a MeetKai Brasil para a IA Soberana do governo. O presidente do Tribunal alertou que os recursos aplicados daqui em diante correm por conta e risco das partes, diante de possível anulação futura. A plataforma tem investimento estimado em R$ 31,4 milhões em cinco anos, e o Serpro deve retomar os trabalhos.</p></article><h2 class="secao">ESG &amp; Sustentabilidade</h2><article class="item"><div class="eyebrow fonte">Correio do Estado</div><h3><a href="https://correiodoestado.com.br/economia/2026/12/07/bb-alcanca-resultado-historico-em-avaliacao-socioambiental.html">Banco do Brasil tem melhor desempenho histórico no CDP 2026</a></h3><p class="resumo">O Banco do Brasil manteve a nota A em mudanças climáticas pelo terceiro ano seguido e subiu de B para A- em florestas e segurança hídrica, atingindo nível de liderança nas três áreas. A carteira de crédito sustentável somou R$ 431,5 bilhões em setembro, cerca de 30% do total. Durante a COP31, o banco ampliou parcerias internacionais em finanças sustentáveis e mercado de carbono.</p></article><article class="item"><div class="eyebrow fonte">ESG Inside</div><h3><a href="https://esginside.com.br/2026/12/03/koppert-brasil-publica-primeiro-relatorio-esg-e-apresenta-indicadores-de-sustentabilidade/">Koppert Brasil publica seu primeiro Relatório ESG</a></h3><p class="resumo">A Koppert Brasil, de controle biológico para a agricultura, divulgou o primeiro relatório ESG, com dados de 2025 e indicadores de sustentabilidade. A empresa prevê definir metas para os temas prioritários nos próximos ciclos; ainda não há metas quantitativas anunciadas.</p></article><section class="tarja"><div class="eyebrow tarja-label">Monitoramento</div><h2 class="tarja-titulo">Carteira Ecotransforma</h2><article class="item"><div class="eyebrow fonte">Portal do Agronegócio</div><h3><a href="https://portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/rabobank-projeta-dolar-a-r-5-35-no-fim-de-2026-e-ve-contas-publicas-como-teste-para-o-real">Rabobank mantém dólar a R$ 5,35 no fim de 2026 e vê dívida como teste</a></h3><p class="resumo">Em relatório de 2 de dezembro, o Rabobank manteve projeções de dólar em R$ 5,35 no fim de 2026 e R$ 5,30 no fim de 2027, abaixo das medianas do Focus. O banco avalia que a escolha de Luiz Carlos Trabuco para a Fazenda reduziu o prêmio de risco, mas a continuidade depende de o governo estabilizar a dívida pública. Gancho para FUP: cenário de câmbio e juros ainda condiciona o apetite de investimento de empresas do agro e da carteira.</p></article><article class="item"><div class="eyebrow fonte">Diário do Comércio</div><h3><a href="https://diariodocomercio.com.br/vagas/samarco-vagas-programa-de-trainee">Samarco abre programa de trainee 2027 com 30 vagas</a></h3><p class="resumo">A Samarco abriu inscrições até 18 de janeiro para o programa de trainee 2027, com 30 vagas em Mariana (MG) e Anchieta (ES) e salário inicial de R$ 10.860. A abertura de turma sinaliza retomada de contratações na mineradora.</p></article></section>
+<footer><span>Radar Diário</span><span>2026-12-07</span></footer>
+</body></html>
