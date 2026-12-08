@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-08</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-08</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">Exame</div><h2><a href="https://exame.com/brasil/governo-lula-vai-cobrar-iof-sobre-lci-e-lca-com-tributacao-equivalente-a-5-de-ir/">Governo vai cobrar IOF sobre novas aplicações em LCI, LCA e outros títulos isentos</a></h2><p class="resumo">O governo confirmou nesta segunda-feira (7), na apresentação do pacote fiscal, que vai cobrar IOF sobre novas aplicações em títulos hoje isentos de Imposto de Renda, como LCI, LCA, CRI, CRA e debêntures incentivadas. Segundo o ministro da Fazenda, Dario Durigan, a alíquota será calibrada para equivaler a 5% de IR, e a medida sairá por decreto, sem afetar o dinheiro já aplicado. O decreto e um projeto de lei que eleva a tributação sobre o lucro dos bancos somam estimativa de R$ 22 bilhões por ano em receitas. O pacote inclui ainda uma PEC que limita o crescimento real dos gastos.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Dólar</div><div class="valor">R$ 5,671</div><div class="var down">▼ -0.40%</div></div><div class="tick"><div class="nome">Euro</div><div class="valor">R$ 6,162</div><div class="var down">▼ -0.18%</div></div><div class="tick"><div class="nome">Ibovespa</div><div class="valor">168.867</div><div class="var down">▼ -0.83%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.223</div><div class="var down">▼ -1.02%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">23.826</div><div class="var down">▼ -1.49%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">SpaceMoney</div><h3><a href="https://www.spacemoney.com.br/investimentos/acoes/kepler-weber-opa-preco-r-8-2">Mubadala eleva preço da OPA pela Kepler Weber para R$ 8 por ação</a></h3><p class="resumo">O fundo Brazil Galáxia, ligado à Mubadala Capital, elevou de R$ 7,50 para R$ 8,00 por ação o preço da OPA parcial pela Kepler Weber, segundo fato relevante divulgado nesta segunda-feira (7). A oferta mira até 61,3 milhões de ações ordinárias, o que pode somar até R$ 490,2 milhões e levar o fundo a cerca de 45% do capital. O leilão segue marcado para 17 de dezembro, com liquidação em 6 de janeiro de 2027.</p></article><article class="item"><div class="eyebrow fonte">InfoMoney</div><h3><a href="https://www.infomoney.com.br/mercados/tesla-e-spacex-encerram-negociacoes-sobre-fusao-apos-impasse-acao-tsla-cai-forte/">Tesla e SpaceX encerram negociações de fusão e ação da Tesla despenca</a></h3><p class="resumo">Tesla e SpaceX encerraram nesta segunda-feira (7) as negociações de fusão por falta de acordo sobre a avaliação das empresas, segundo comunicado da Tesla à SEC. O comitê especial do conselho da Tesla foi dissolvido e os contratos com assessores, encerrados. As ações da Tesla recuaram mais de 10% no dia, pressionando a Nasdaq, que caiu cerca de 1,5%.</p></article><h2 class="secao">Captação de Recursos</h2><article class="item"><div class="eyebrow fonte">IstoÉ Dinheiro</div><h3><a href="https://istoedinheiro.com.br/blue-origin-capta-10-bilhoes-avaliacao-140-bilhoes">Blue Origin capta mais de US$ 10 bilhões e passa a valer US$ 140 bilhões</a></h3><p class="resumo">A Blue Origin, de Jeff Bezos, anunciou nesta segunda-feira (7) sua primeira rodada externa, uma Série A de mais de US$ 10 bilhões, com avaliação acima de US$ 140 bilhões. A rodada foi liderada por Bezos, que aportou US$ 2 bilhões, e pela Coatue, com participação de Amazon, Nvidia, OpenAI, Fidelity, Goldman Sachs e Khosla Ventures, entre outros. Os recursos vão ampliar a frequência de lançamentos do foguete New Glenn e as constelações de satélites TeraWave e Project Sunrise; a empresa segue de capital fechado.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">Olhar Digital</div><h3><a href="https://olhardigital.com.br/2026/12/07/inteligencia-artificial/nvidia-openai-e-microsoft-criam-consorcio-para-conectar-agentes-de-ia">Nvidia, OpenAI, Microsoft e Notion criam consórcio para conectar agentes de IA</a></h3><p class="resumo">Nvidia, OpenAI, Microsoft e Notion formaram um consórcio para padronizar a troca de dados e contexto entre agentes de IA de plataformas diferentes, segundo a Bloomberg nesta segunda-feira (7). As empresas se comprometem a adotar e ampliar padrões existentes, como MCP e AGENTS.md, e a criar novos onde não houver. Em carta aberta, convidam outras companhias a aderir; quem ficar de fora poderá se conectar via API. Histórico de conversas e memórias dos usuários podem continuar privados.</p></article><article class="item"><div class="eyebrow fonte">Times Brasil</div><h3><a href="https://timesbrasil.com.br/brasil/cade-aprova-aquisicao-da-startup-de-ia-neospace-pelo-itau-unibanco/">Cade aprova sem restrições compra da startup de IA Neospace pelo Itaú</a></h3><p class="resumo">O Cade aprovou sem restrições a aquisição de 100% da startup de inteligência artificial Neospace pelo Itaú Unibanco, conforme publicação no Diário Oficial da União nesta segunda-feira (7). O negócio soma R$ 2,925 bilhões, com parte do pagamento diferida ao longo de cinco anos. A operação ainda depende do aval do Banco Central.</p></article><h2 class="secao">ESG &amp; Sustentabilidade</h2><article class="item"><div class="eyebrow fonte">eixos</div><h3><a href="https://eixos.com.br/transicao-energetica/cemig-entra-no-mercado-voluntario-de-carbono-com-oferta-de-870-mil-creditos/">Cemig entra no mercado voluntário de carbono com 870 mil créditos</a></h3><p class="resumo">A Cemig estreou no mercado voluntário de carbono com a oferta de 870 mil créditos, cada um equivalente a uma tonelada de CO2e, gerados por nove parques eólicos. Os créditos são negociados na plataforma ACX Brasil, com registro na B3. A companhia diz que a iniciativa faz parte da diversificação de negócios e complementa a venda de energia renovável, e trabalha na homologação de uma nova safra de créditos.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">TV Sim Brasil</div><h3><a href="https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/05/comercializacao-safra-soja-recorde-76-milhoes-toneladas">Comercialização da safra de soja 2026/27 bate recorde com 76,2 milhões de toneladas</a></h3><p class="resumo">Produtores brasileiros já negociaram cerca de 76,2 milhões de toneladas da safra de soja 2026/27, recorde para o período, contra 73,1 milhões no mesmo ponto do ciclo anterior. O avanço de 4,2% foi favorecido pelo dólar mais alto e pela recuperação dos prêmios de exportação. As projeções de produção variam entre 178 milhões (Rabobank) e até 190 milhões de toneladas no setor privado; a Conab estima 181,6 milhões.</p></article><article class="item"><div class="eyebrow fonte">Portal do Agronegócio</div><h3><a href="https://portaldoagronegocio.com.br/agricultura/milho-e-sorgo/noticias/preco-do-milho-recua-no-brasil-mesmo-com-exportacoes-no-maior-nivel-de-2026">Preço do milho recua no início de dezembro mesmo com exportações no maior nível do ano</a></h3><p class="resumo">Os preços do milho voltaram a cair no início de dezembro, após a alta de novembro, segundo o Cepea, com compradores abastecidos adiando negócios à espera de cotações menores. A Safras &amp; Mercado registrou média de R$ 63,75 por saca, queda de 2,42%. A necessidade de liberar armazéns para a nova safra de soja pode levar mais milho ao mercado interno e pressionar os preços, apesar de exportações no maior nível de 2026.</p></article><section class="tarja"><div class="eyebrow tarja-label">Monitoramento</div><h2 class="tarja-titulo">Carteira Ecotransforma</h2><article class="item"><div class="eyebrow fonte">PSR</div><h3><a href="https://psr-inc.com/pt-br/noticia/psr-e-ctg-brasil-avancam-em-projeto-sobre-usinas-reversiveis-com-visitas-tecnicas-a-usinas-na-china">CTG Brasil e PSR avançam em P&amp;D sobre usinas reversíveis com visitas técnicas na China</a></h3><p class="resumo">A CTG Brasil e a consultoria PSR divulgaram nesta segunda-feira (7) o avanço de um projeto de P&amp;D sobre planejamento integrado de geração, transmissão e armazenamento, focado em usinas hidrelétricas reversíveis como armazenamento de longa duração. A equipe visitou usinas e institutos chineses (CRSRI, SIDRI, Dongfang e China Three Gorges) para atualizar custos e métodos de dimensionamento do modelo HERA. Gancho de FUP: agenda ativa de inovação e transição energética — boa porta para pauta de patrocínio ligada a ciência e tecnologia.</p></article><article class="item"><div class="eyebrow fonte">Click Guarulhos</div><h3><a href="https://www.clickguarulhos.com.br/2026/12/05/gru-airport-suspende-temporariamente-o-recebimento-de-cargas-secas-de-importacao/">GRU Airport suspende recebimento de cargas de importação por volume acima do previsto</a></h3><p class="resumo">A GRU Airport suspendeu de 7 a 11 de dezembro o recebimento de novas cargas secas de importação no terminal TECA, em Guarulhos, porque o volume ficou muito acima do previsto e o pico, que costuma acabar em novembro, se estendeu. A concessionária responde por 55% das importações aéreas do país e prevê ampliar em 3.500 posições (90%) a armazenagem de cargas grandes até o fim de dezembro. Gancho de FUP: operação em expansão e alta demanda — contexto favorável para retomar conversa de patrocínio para 2027.</p></article></section>
+<footer><span>Radar Diário</span><span>2026-12-08</span></footer>
+</body></html>
