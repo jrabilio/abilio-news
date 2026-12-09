@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-09</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-09</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">CNN Brasil</div><h2><a href="https://www.cnnbrasil.com.br/politica/camara-acelera-tramitacao-do-novo-ajuste-fiscal-analise-deve-ser-amanha/">Câmara aprova urgência do ajuste fiscal e Motta marca votação do mérito para esta quarta</a></h2><p class="resumo">A Câmara aprovou na terça-feira (8) o regime de urgência para o projeto de lei do novo ajuste fiscal, que pode ir direto ao plenário, e o presidente da Casa, Hugo Motta, sinalizou votar o mérito nesta quarta (9), com relatoria de Cláudio Cajado (PP-BA). O texto eleva a CSLL dos bancos de 20% para 25%, cria IR mínimo de 10% para produtores rurais com renda acima de R$ 600 mil ao ano e institui Cide de 5% sobre a receita bruta de big techs. Segundo o governo, o pacote soma impacto de R$ 100,4 bilhões no primário de 2027, sendo R$ 22 bilhões do projeto de lei e R$ 78,4 bilhões da PEC, que começa pelo Senado.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Dólar</div><div class="valor">R$ 5,712</div><div class="var up">▲ +0.02%</div></div><div class="tick"><div class="nome">Euro</div><div class="valor">R$ 6,201</div><div class="var down">▼ -0.03%</div></div><div class="tick"><div class="nome">Ibovespa</div><div class="valor">167.726</div><div class="var down">▼ -0.68%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.257</div><div class="var up">▲ +0.48%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">24.026</div><div class="var up">▲ +0.84%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">SpaceMoney</div><h3><a href="https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje/ibovespa-dolar-pacote-fiscal">Ibovespa tem sexta queda seguida e dólar sobe a R$ 5,72 com dúvidas sobre o pacote fiscal</a></h3><p class="resumo">O Ibovespa recuou 0,68% na terça-feira (8), aos 167.726 pontos, emendando o sexto pregão consecutivo de baixa. O dólar à vista subiu cerca de 0,6% e fechou perto de R$ 5,72, depois de tocar R$ 5,80 na máxima do dia. O movimento refletiu a recepção cautelosa ao pacote fiscal apresentado na véspera, que o mercado considera insuficiente para conter o crescimento dos gastos obrigatórios.</p></article><article class="item"><div class="eyebrow fonte">Atlas Público (comunicado CVM)</div><h3><a href="https://atlaspublico.com.br/cvm/noticias/weg-acorda-compra-de-51pct-da-distribuidora-canadense-v-j-108962">WEG fecha acordo para comprar 51% da distribuidora canadense V.J. Pamensky por R$ 481 milhões</a></h3><p class="resumo">A WEG comunicou ao mercado na terça-feira (8) acordo para adquirir 51% da V.J. Pamensky Canada, distribuidora de seus produtos no Canadá, por CAD 120,2 milhões (cerca de R$ 481 milhões). Fundada em 1977 e sediada em Toronto, a empresa faturou CAD 185,5 milhões no último exercício e tem escritórios em cinco cidades canadenses. A conclusão depende de condições precedentes e aprovações regulatórias; com ela, a WEG passa a controlar a distribuidora e pode ampliar a participação no futuro.</p></article><h2 class="secao">Captação de Recursos</h2><article class="item"><div class="eyebrow fonte">Startups</div><h3><a href="https://startups.com.br/negocios/rodada-de-investimento/mottu-vira-unicornio-com-rodada-de-us-125m-liderada-pela-uber/">Mottu vira unicórnio com rodada de US$ 125 milhões liderada pela Uber</a></h3><p class="resumo">A Mottu, plataforma de aluguel de motos para entregadores, captou US$ 125 milhões em rodada liderada pela Uber, com Baillie Gifford e Valor Capital, e passou a ser avaliada em US$ 1,2 bilhão. Junto com o aporte, a Uber fechou acordo que dá a motociclistas da Uber Moto preços preferenciais e cashback na Mottu. A empresa administra cerca de 250 mil motos em mais de 500 bases no Brasil e no México e projeta receita de US$ 400 milhões em 2026, alta de 64%. Os recursos irão para produto, contratações e redução de custos de manutenção.</p></article><article class="item"><div class="eyebrow fonte">Dealroom</div><h3><a href="https://dealroom.co/news/179405-konasense-raises-5m-seed-to-govern-enterprise-ai-use/">KonaSense capta US$ 5 milhões e Google e Monashees lançam fundo de US$ 10 milhões para IA</a></h3><p class="resumo">A paulistana KonaSense, de cibersegurança e governança de IA, levantou US$ 5 milhões em rodada seed liderada pela 14B, com Google AI Futures Fund e Monashees, somando US$ 6,3 milhões captados. A plataforma monitora como funcionários e agentes usam ferramentas como ChatGPT, Claude, Gemini e Copilot com dados corporativos. A rodada coincide com o lançamento do Gama Fund, de US$ 10 milhões, parceria do Google AI Futures Fund com a Monashees que pode aportar até US$ 2 milhões por startup brasileira de IA.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/inteligencia-artificial/anthropic-proibe-uso-do-claude-para-criar-novas-formas-de-quebrar-criptografia/">Anthropic proíbe uso do Claude para criar novas formas de quebrar criptografia</a></h3><p class="resumo">A Anthropic passou a proibir o uso do Claude para desenvolver ou aperfeiçoar métodos de quebra da criptografia usada em larga escala, como a que protege comunicações bancárias. Os filtros já estão ativos nos modelos atuais da empresa e valem também para clientes de seu programa voltado a profissionais de segurança. A companhia estima que a regra afete menos de 0,006% das sessões. A mudança vem três dias após Anthropic e OpenAI relatarem fragilidades na criptografia da internet e anteciparem a migração pós-quântica para o primeiro semestre de 2027.</p></article><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/inteligencia-artificial/google-lanca-nano-banana-3-ia-que-edita-partes-da-imagem-veja-como-usar/">Google lança Nano Banana 3, modelo que edita só a parte escolhida da imagem</a></h3><p class="resumo">O Google lançou na terça-feira (8) o Nano Banana 3, modelo de imagem que identifica objetos e altera apenas a área selecionada pelo usuário. A novidade vem com editor reformulado no Gemini, edição por camadas, fundo transparente e opção de salvar estilos. O acesso é global para maiores de 18 anos, inclusive sem assinatura, com limites por plano e liberação gradual da nova interface.</p></article><h2 class="secao">ESG &amp; Sustentabilidade</h2><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/esg/as-tres-rotas-para-o-futuro-da-amazonia-o-combate-as-queimadas-e-inegociavel/">Concertação pela Amazônia lança plano com 59 ações até 2030, com foco em queimadas</a></h3><p class="resumo">A rede Uma Concertação pela Amazônia, com mais de 3.600 integrantes, lançou o documento &#x27;Rota 26–30&#x27;, com 59 ações prioritárias para a região até 2030. Entre as propostas estão institucionalizar brigadas comunitárias de incêndio e acelerar a destinação de cerca de 50 milhões de hectares de florestas públicas. O lançamento ocorre depois de a Amazônia registrar 21.638 focos de fogo em novembro, o maior número para o mês em 22 anos, segundo o Inpe. O plano será apresentado ao governo no início de 2027.</p></article><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/esg/a-aposta-de-us-52-milhoes-da-fundacao-da-visa-para-escalar-negocios-de-mulheres-no-brasil/">Fundação Visa destina US$ 5,2 milhões a 11 organizações de empreendedorismo feminino no Brasil</a></h3><p class="resumo">A Fundação Visa anunciou US$ 5,2 milhões (cerca de R$ 29,5 milhões) para 11 organizações brasileiras que apoiam negócios liderados por mulheres. A terceira edição do programa Potência Feminina, com o Instituto Rede Mulher Empreendedora, será levada a novas cidades após alcançar cerca de 6 mil mulheres na edição anterior. A meta é capacitar 5 mil empreendedoras até 2029, com capital semente e mentoria individual para 200 delas.</p></article><h2 class="secao">Lei Rouanet &amp; Incentivos Culturais</h2><article class="item"><div class="eyebrow fonte">Atlas Público (DOU)</div><h3><a href="https://atlaspublico.com.br/noticias/secretaria-de-fomento-e-incentivo-a-cultura-homologa-175-108549">MinC homologa 175 projetos da Lei Rouanet com até R$ 304,5 milhões para captar até 31/12</a></h3><p class="resumo">A Portaria SEFIC/MinC nº 836, publicada no Diário Oficial de terça-feira (8), homologou 175 projetos culturais que podem captar até R$ 304,5 milhões em patrocínios e doações via Lei Rouanet. Em geral, a janela de captação vai de 8 a 31 de dezembro de 2026, último prazo para aportes que contam como dedução no IR deste ano. O maior projeto é a requalificação do Sítio Roberto Burle Marx, com limite de R$ 23,3 milhões. Os projetos abrangem artes cênicas, música, artes visuais, patrimônio, humanidades e museus.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">Canal Rural</div><h3><a href="https://www.canalrural.com.br/economia/faep-critica-cobranca-de-iof-sobre-lcas-e-ir-sobre-renda-rural/">Faep critica IOF sobre LCAs e IR sobre renda rural no pacote fiscal</a></h3><p class="resumo">O Sistema Faep criticou as medidas do pacote fiscal que atingem o agro: a cobrança de IOF sobre novas emissões de Letras de Crédito do Agronegócio (LCAs) e a inclusão da renda rural de pessoas físicas de alta renda no IR mínimo. A entidade argumenta que a LCA é fonte relevante do crédito rural e que a tributação deve encarecer o financiamento ao produtor. O projeto que trata do IR mínimo e da CSLL dos bancos pode ser votado pela Câmara nesta quarta-feira (9).</p></article><article class="item"><div class="eyebrow fonte">Farmnews</div><h3><a href="https://farmnews.com.br/mercado/exportacao-de-carne-bovina-primeira-parcial-de-dezembro-de-2026">Exportação de carne bovina começa dezembro 32% abaixo do ritmo de 2025, mas com preço recorde</a></h3><p class="resumo">Nos quatro primeiros dias úteis de dezembro, o Brasil embarcou em média 9,38 mil toneladas diárias de carne bovina in natura, queda de 32,2% frente a dezembro de 2025. O acumulado do mês soma 37,55 mil toneladas. Em compensação, o preço médio de exportação ficou em US$ 6,72 por quilo, mais de 20% acima de um ano antes, e pode renovar a máxima histórica para dezembro. O consumo interno também começou o mês mais fraco que o esperado.</p></article><section class="tarja"><div class="eyebrow tarja-label">Monitoramento</div><h2 class="tarja-titulo">Carteira Ecotransforma</h2><article class="item"><div class="eyebrow fonte">Cenário Energia</div><h3><a href="https://cenarioenergia.com.br/2026/12/07/engie-investe-r-488-milhoes-em-tecnologias-para-aumentar-seguranca-em-obras-de-transmissao/">Engie Brasil investe R$ 4,88 milhões em P&amp;D para segurança em obras de transmissão</a></h3><p class="resumo">A Engie Brasil investiu R$ 4,88 milhões em projeto de PD&amp;I com o Lactec, no programa regulado pela Aneel, para reduzir riscos em obras de linhas de transmissão. As soluções incluem treinamento em realidade virtual para montagem de torres, dispositivo de identificação com lote pioneiro de 960 conjuntos e drones que comparam torres construídas ao modelo 3D. Gancho de FUP: a empresa segue com verba ativa em inovação regulada e no início do mês venceu o leilão de baterias — bom momento para retomar conversa sobre patrocínio incentivado antes do fechamento do ano fiscal.</p></article></section>
+<footer><span>Radar Diário</span><span>2026-12-09</span></footer>
+</body></html>
