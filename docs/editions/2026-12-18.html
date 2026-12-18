@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-18</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-18</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">Exame</div><h2><a href="https://exame.com/economia/bc-corta-pela-metade-projecao-do-pib-de-2027-para-07-e-eleva-previsao-de-inflacao-a-51/">BC vê 67% de chance de inflação estourar o teto em 2027 e corta PIB do ano pela metade, para 0,7%</a></h2><p class="resumo">O Relatório de Política Monetária divulgado pelo Banco Central na quinta-feira (17) elevou de 33% para 67% a probabilidade de o IPCA fechar 2027 acima do teto de 4,5%. A projeção de inflação é de 5,5% em 2026 e 5,1% em 2027, com retorno ao intervalo de tolerância só no 1º trimestre de 2028. A estimativa de crescimento do PIB de 2027 caiu de 1,4% para 0,7%. O BC cita desvalorização do real, piora das expectativas e passou a incluir uma estimativa dos possíveis efeitos do fim da escala 6x1 sobre os preços.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Dólar</div><div class="valor">R$ 5,68</div><div class="var down">▼ -1.74%</div></div><div class="tick"><div class="nome">Euro</div><div class="valor">R$ 6,08</div><div class="var down">▼ -1.12%</div></div><div class="tick"><div class="nome">Ibovespa</div><div class="valor">165.026</div><div class="var up">▲ +0.87%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.197</div><div class="var up">▲ +3.19%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">24.420</div><div class="var up">▲ +4.14%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">Agência Brasil</div><h3><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida">Conselho do FGTS reduz juros e eleva teto de imóveis do Minha Casa, Minha Vida</a></h3><p class="resumo">Em reunião extraordinária na quinta-feira (17), o Conselho Curador do FGTS cortou os juros da Faixa 3 (renda de R$ 5 mil a R$ 7,6 mil) de 8,16% para 7,5% ao ano e os da Classe Média (até R$ 11,6 mil) de 10% para 9%. Os limites de valor dos imóveis das Faixas 1 e 2 subiram em média 7%, com teto de R$ 290 mil nas grandes metrópoles. Em 2026, o FGTS destinou R$ 140,5 bilhões ao programa. A medida é positiva para construtoras de baixa renda listadas na B3.</p></article><article class="item"><div class="eyebrow fonte">Correio Braziliense</div><h3><a href="https://www.correiobraziliense.com.br/cidades-df/2026/12/7556311-acordo-preve-reestruturacao-do-brb-e-mantem-banco-100-publico.html">GDF e União fecham acordo para reestruturar o BRB, que segue 100% público; texto vai ao STF</a></h3><p class="resumo">O Governo do Distrito Federal e a União firmaram na quinta-feira (17), no Ministério da Fazenda, um acordo para reestruturar o Banco de Brasília após as perdas ligadas ao Banco Master. Segundo a governadora Celina Leão, o banco seguirá 100% público e depósitos judiciais e correntistas não terão prejuízo. Pela proposta, ativos e passivos ligados ao Master e cerca de R$ 24 bilhões em depósitos judiciais saem do balanço do banco. O acordo ainda depende de homologação do ministro Luiz Fux, no STF.</p></article><article class="item"><div class="eyebrow fonte">TV Sim Brasil</div><h3><a href="https://tvsimbrasil.com.br/sp/sao-paulo/negocios/noticia/2026/12/18/farmelhor-compra-poupaqui-soma-142-lojas-sp">FarMelhor compra 60% da Poupaqui e chega a 142 farmácias em SP</a></h3><p class="resumo">A rede mineira FarMelhor adquiriu 60% da Poupaqui, de São José do Rio Preto (SP), e assumiu o controle da rede, sem revelar o valor. O empresário Gustavo Freitas mantém os 40% restantes e as duas bandeiras seguem separadas. A presença conjunta em São Paulo salta de 70 para 142 farmácias, e as redes devem faturar juntas R$ 1 bilhão em 2026. É a segunda aquisição da FarMelhor no ano, após 45% da Previmune.</p></article><h2 class="secao">Captação de Recursos</h2><article class="item"><div class="eyebrow fonte">Visno Invest</div><h3><a href="https://visnoinvest.com.br/news/17183/axia-energia-axia3-aprova-16a-emissao-de-debentures-de-r-11-bi">Axia Energia aprova 16ª emissão de debêntures, de R$ 1,1 bilhão</a></h3><p class="resumo">O Conselho de Administração da Axia Energia aprovou na quarta-feira (16) a 16ª emissão de debêntures da companhia, no valor total de R$ 1,1 bilhão. A remuneração prevista é de DI + 0,37% ao ano, com vencimento em junho de 2032 (66 meses). A empresa ressalta que o comunicado é apenas a aprovação e não constitui oferta. A emissão sucede a 15ª, de até R$ 1,2 bilhão, aprovada em novembro.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">TV Sim Brasil</div><h3><a href="https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/18/votacao-marco-legal-ia-adiada-segunda-obstrucao">Votação do Marco Legal da IA na Câmara e no Senado fica para segunda (21)</a></h3><p class="resumo">A votação do PL 2338/23, que regulamenta a inteligência artificial, foi adiada para segunda-feira (21) após a oposição ameaçar obstruir a votação do Orçamento de 2027 e dos vetos caso o tema fosse votado na sexta, dia de diplomação dos eleitos. O acordo foi fechado entre Davi Alcolumbre e Hugo Motta. A Câmara já havia aprovado a urgência na quarta (16), por 298 a 154. Alcolumbre disse que o marco da IA será a principal votação do Senado na segunda.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">Canal Rural</div><h3><a href="https://www.canalrural.com.br/agricultura/safra-brasileira-de-graos-e-estimada-em-3653-milhoes-de-toneladas-em-2026-27/">Conab estima safra de grãos 2026/27 em 365,3 milhões de toneladas</a></h3><p class="resumo">O 3º levantamento da Conab, divulgado na terça-feira (15), estima a safra 2026/27 em 365,3 milhões de toneladas, 4,3 milhões acima do ciclo anterior, com área de 85,3 milhões de hectares. A produtividade média deve recuar 1,1%, efeito do El Niño. A soja foi mantida em 181,6 milhões de toneladas e o milho total é projetado em 147,6 milhões. O trigo deve cair 36,7%, para cerca de 5 milhões de toneladas.</p></article><section class="tarja"><div class="eyebrow tarja-label">Monitoramento</div><h2 class="tarja-titulo">Carteira Ecotransforma</h2><article class="item"><div class="eyebrow fonte">Hipersuper</div><h3><a href="https://hipersuper.pt/2026/12/16/tetra-pak-obtem-classificacao-a-do-cdp-em-seguranca-hidrica">Tetra Pak sobe para nota A do CDP em Segurança Hídrica e entra na Corporate A List</a></h3><p class="resumo">A Tetra Pak passou de A- para A em Segurança Hídrica no CDP, entrando na Corporate A List, alcançada por só 6% das empresas avaliadas; manteve A- em Florestas e B em Clima. Em 2025, a captação de água nas fábricas ficou 21% abaixo da base de 2019, rumo à meta de -35% até 2030. Gancho de FUP: reconhecimento ESG fresco abre pauta para patrocínio de projetos socioambientais ligados à água via leis de incentivo.</p></article><article class="item"><div class="eyebrow fonte">Visno Invest</div><h3><a href="https://visnoinvest.com.br/news/17067/engie-brasil-egie3-aprova-jcp-de-r-00724-por-acao-data-com-em-17-12">Engie Brasil aprova JCP com data-com em 17/12 e pagamento em janeiro</a></h3><p class="resumo">A Engie Brasil Energia aprovou juros sobre capital próprio de R$ 0,0724 por ação, com data-com em 17 de dezembro e pagamento em 12 de janeiro de 2027. A distribuição de fim de exercício reflete a geração de caixa da companhia, que neste mês também anunciou oferta de R$ 1,5 bilhão em debêntures pela subsidiária Graúna Transmissora. Gancho de FUP: empresa com lucro tributável e caixa no fechamento do ano — janela para pautar patrocínio incentivado com dedução no IR de 2026 até 31/12.</p></article></section>
+<footer><span>Radar Diário</span><span>2026-12-18</span></footer>
+</body></html>
