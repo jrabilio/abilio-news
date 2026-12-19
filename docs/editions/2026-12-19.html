@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-19</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-19</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">Jornal do Comércio</div><h2><a href="https://www.jornaldocomercio.com/politica/2026/12/1274316-camara-aprova-urgencia-para-o-projeto-de-lei-que-regulamenta-inteligencia-artificial-no-brasil.html">Câmara aprova urgência para o projeto que regulamenta a inteligência artificial</a></h2><p class="resumo">A Câmara aprovou na quarta-feira (16) o pedido de urgência para o PL 2338/2023, que cria o marco legal da IA no Brasil, por 298 votos a 154. Com a urgência, o texto, que veio do Senado, pode ir direto ao plenário sem passar por todas as etapas das comissões. A aprovação da urgência não significa aprovação do mérito. Se a Câmara alterar o conteúdo, o projeto volta ao Senado antes de seguir para sanção.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Dólar</div><div class="valor">R$ 5,77 (16/12)</div><div class="var flat"> </div></div><div class="tick"><div class="nome">Euro</div><div class="valor">R$ 6,15 (16/12)</div><div class="var flat"> </div></div><div class="tick"><div class="nome">Ibovespa</div><div class="valor">165.061</div><div class="var up">▲ +0.02%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.301</div><div class="var up">▲ +1.46%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">24.888</div><div class="var up">▲ +1.92%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">Agência Brasil (via Acessa.com)</div><h3><a href="https://www.acessa.com/economia/2026/12/346510-conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida.html">FGTS reduz juros e eleva tetos de imóveis no Minha Casa, Minha Vida</a></h3><p class="resumo">O Conselho Curador do FGTS aprovou, em reunião extraordinária na quinta-feira (17), juros menores e limites de financiamento maiores no Minha Casa, Minha Vida. Na Faixa 3 (renda de R$ 5 mil a R$ 7,6 mil) a taxa cai de 8,16% para 7,5% ao ano; na Classe Média (renda de até R$ 11,6 mil), de 10% para 9%. Nas Faixas 1 e 2 o valor máximo do imóvel sobe em média 7%, com teto de R$ 290 mil em grandes metrópoles com mais de 750 mil habitantes. Segundo o Ministério do Trabalho, o FGTS destinou R$ 140,5 bilhões ao funding do programa em 2026.</p></article><article class="item"><div class="eyebrow fonte">Bloomberg Línea</div><h3><a href="https://www.bloomberglinea.com.br/negocios/stellantis-perde-71-na-bolsa-em-2026-e-e-superada-pela-renault-em-valor-de-mercado/">Stellantis perde 71% na bolsa em 2026 e é superada pela Renault em valor de mercado</a></h3><p class="resumo">As ações da Stellantis acumulam queda de 71% em 2026, a pior do índice Stoxx 600, e a dona de Fiat e Jeep passou a valer menos que a Renault na bolsa, com capitalização em torno de 8,1 bilhões de euros cada, segundo a Bloomberg Línea. O mercado reage à demanda fraca e a paralisações generalizadas de fábricas. A empresa anunciou semanas de parada em unidades de EUA, Canadá e México no início de 2027 para reduzir estoques. No começo do ano, a Stellantis valia cerca de 16 bilhões de euros a mais que a rival francesa.</p></article><article class="item"><div class="eyebrow fonte">Cenário Energia</div><h3><a href="https://cenarioenergia.com.br/2026/12/17/aneel-aprova-tarifa-de-repasse-de-itaipu-277-menor-para-2027/">Aneel aprova tarifa provisória de Itaipu 27,7% menor para 2027</a></h3><p class="resumo">A Aneel aprovou tarifa de repasse de Itaipu de US$ 12,76 por kW.mês para 2027, queda de 27,7% sobre os US$ 17,66 vigentes, com aplicação a partir de 1º de janeiro. O valor é provisório: o custo definitivo depende do Conselho de Administração de Itaipu e das negociações entre Brasil e Paraguai. A potência contratada pela ENBPar também cai 27,9%. A tarifa define quanto as distribuidoras cotistas pagam à ENBPar, o que pode aliviar a conta de luz.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">Jornal do Comércio</div><h3><a href="https://www.jornaldocomercio.com/politica/2026/12/1274316-camara-aprova-urgencia-para-o-projeto-de-lei-que-regulamenta-inteligencia-artificial-no-brasil.html">Câmara aprova urgência para o projeto que regulamenta a inteligência artificial</a></h3><p class="resumo">A Câmara aprovou na quarta-feira (16) o pedido de urgência para o PL 2338/2023, que cria o marco legal da IA no Brasil, por 298 votos a 154. Com a urgência, o texto, que veio do Senado, pode ir direto ao plenário sem passar por todas as etapas das comissões. A aprovação da urgência não significa aprovação do mérito. Se a Câmara alterar o conteúdo, o projeto volta ao Senado antes de seguir para sanção.</p></article><article class="item"><div class="eyebrow fonte">CNN Brasil</div><h3><a href="https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-cria-regras-para-big-techs/">Senado aprova projeto que cria regras de concorrência para big techs; texto vai à sanção</a></h3><p class="resumo">O Senado aprovou na quarta-feira (16), por 39 votos a 34, o PL 4.675/2025, o PL dos Mercados Digitais, que segue para sanção presidencial. O texto amplia os poderes do Cade para atuar de forma preventiva sobre grandes plataformas digitais e cria uma superintendência especial no órgão. O projeto trata apenas de concorrência, sem regras de moderação de conteúdo. Segundo a Folha de Pernambuco, a lei entraria em vigor 60 dias após a publicação.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">CNN Brasil</div><h3><a href="https://cnnbrasil.com.br/agro/conab-reduz-projecao-para-safra-de-graos-a-3653-milhoes-de-toneladas">Conab reduz projeção da safra de grãos 2026/27 para 365,3 milhões de toneladas</a></h3><p class="resumo">No terceiro levantamento da safra 2026/27, divulgado em 15 de dezembro, a Conab estimou a produção de grãos em 365,3 milhões de toneladas, 800 mil toneladas abaixo da estimativa de novembro (366,1 milhões). A soja foi mantida em 181,6 milhões de toneladas e o milho total ficou em 147,6 milhões, com a primeira safra revisada de 32,1 para 31,7 milhões. O trigo caiu de 5,26 para 4,99 milhões de toneladas, com perdas de produtividade no Sul. A companhia cita clima adverso e menor área de milho no Centro-Oeste.</p></article>
+<footer><span>Radar Diário</span><span>2026-12-19</span></footer>
+</body></html>
