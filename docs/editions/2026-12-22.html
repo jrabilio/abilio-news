@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-22</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-22</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">InfoMoney</div><h2><a href="https://www.infomoney.com.br/politica/reforma-tributaria-entenda-o-adiamento-autorizado-por-toffoli-e-o-que-falta-decidir/">Toffoli homologa acordo e adia cobrança de CBS e IBS para março de 2027</a></h2><p class="resumo">O ministro Dias Toffoli, do STF, homologou na segunda-feira (21) o acordo entre governo e setor produtivo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança de CBS, IBS e Imposto Seletivo. Até lá, seguem valendo as regras atuais de PIS, Cofins, IPI, ICMS, ISS e IOF sobre seguros. O impacto fiscal líquido é estimado em até R$ 11,3 bilhões, a ser incorporado ao Orçamento de 2027. A decisão já produz efeitos, mas ainda passa por análise do plenário da Corte.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Dólar</div><div class="valor">R$ 5,66</div><div class="var down">▼ -0.07%</div></div><div class="tick"><div class="nome">Euro</div><div class="valor">R$ 6,04</div><div class="var down">▼ -0.29%</div></div><div class="tick"><div class="nome">Ibovespa</div><div class="valor">167.388</div><div class="var up">▲ +1.41%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.349</div><div class="var up">▲ +0.66%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">25.017</div><div class="var up">▲ +0.52%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">Times Brasil</div><h3><a href="https://timesbrasil.com.br/empresas-e-negocios/raizen-prepara-venda-de-distribuidora-avaliada-em-ate-r-51-bilhoes-apos-reestruturacao-de-dividas/">Raízen prepara venda de distribuidora avaliada em até R$ 51 bilhões</a></h3><p class="resumo">A Raízen iniciou os preparativos para vender o controle da operação de distribuição de combustíveis e lubrificantes, avaliada entre R$ 40 bilhões e R$ 51 bilhões. Os bancos Moelis e Citigroup foram escolhidos para assessorar o processo, embora o contrato ainda não tenha sido formalmente assinado. O movimento vem após a companhia concluir, em 18 de dezembro, a reorganização de mais de R$ 61 bilhões em dívidas.</p></article><article class="item"><div class="eyebrow fonte">Suno</div><h3><a href="https://www.suno.com.br/noticias/ibovespa-fechamento-alta-csn-petrobras-21122026/">CSN salta 10% e Ibovespa sobe 1,41%, aos 167 mil pontos</a></h3><p class="resumo">O Ibovespa fechou a segunda-feira (21) em alta de 1,41%, aos 167.388 pontos, acompanhando o exterior, em um pregão de liquidez reduzida. A CSN liderou o índice, com alta de 10,47%, a R$ 3,06, em meio às negociações ligadas à sua reestruturação financeira. O volume negociado foi de R$ 22,33 bilhões, abaixo da média diária de dezembro, de R$ 34 bilhões.</p></article><h2 class="secao">Captação de Recursos</h2><article class="item"><div class="eyebrow fonte">Startups</div><h3><a href="https://startups.com.br/negocios/rodada-de-investimento/galaxies-capta-r-23m-para-testar-campanhas-com-consumidores-que-nao-existem/">Galaxies capta R$ 23 milhões em rodada seed com Google e Monashees</a></h3><p class="resumo">A Galaxies, que usa personas sintéticas de IA para testar campanhas de marketing, levantou cerca de US$ 4 milhões (R$ 23 milhões). A rodada foi coliderada pelo Google AI Futures Fund e pela Monashees, por meio do Gama Fund, e pela DGF. A empresa afirma ter se tornado lucrativa em 2026 e tem 20 clientes pagantes, entre eles Ambev, Nubank e L&#x27;Oréal. O plano é expandir a operação comercial.</p></article><article class="item"><div class="eyebrow fonte">TV Sim Brasil</div><h3><a href="https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/19/allugg-capta-30-milhoes-polo-capital-fidc">Allugg capta R$ 30 milhões via FIDC com a Polo Capital</a></h3><p class="resumo">A Allugg, startup de locação de equipamentos de tecnologia para empresas, captou R$ 30 milhões por meio de um FIDC ancorado pela Polo Capital. Do total, R$ 20 milhões já foram aportados e o restante será liberado em parcelas ao longo de 12 meses. A empresa diz ter superado R$ 25 milhões em receita recorrente anual e projeta faturar R$ 50 milhões em até dois anos.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/inteligencia-artificial/o-que-se-sabe-sobre-o-opus-5-6-modelo-mais-poderoso-da-linha-opus-do-claude/">Anthropic lança Claude Opus 5.6 e Sonnet 5.6</a></h3><p class="resumo">A Anthropic lançou na segunda-feira (21) os modelos Claude Opus 5.6, voltado a tarefas longas de programação e análise, e Sonnet 5.6, mais rápido e com metade do preço por token. O Opus 5.6 mantém o valor da versão anterior na API: US$ 4 por milhão de tokens de entrada e US$ 20 por milhão de saída. A janela de contexto é de 1 milhão de tokens.</p></article><article class="item"><div class="eyebrow fonte">O Povo / Agência Brasil</div><h3><a href="https://www.opovo.com.br/noticias/politica/2026/12/21/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro.html">Câmara adia votação do marco legal da IA para fevereiro</a></h3><p class="resumo">O presidente da Câmara, Hugo Motta, anunciou na segunda-feira (21) que o PL 2338/23, que institui a Lei Geral de Inteligência Artificial, ficará para a próxima legislatura. A expectativa é votar o texto na primeira semana de fevereiro de 2027. Segundo Motta, o prazo permitirá ao relator, Aguinaldo Ribeiro, discutir a proposta com mais setores. Parlamentares manifestaram receio de pressão das grandes empresas de tecnologia.</p></article><h2 class="secao">ESG &amp; Sustentabilidade</h2><article class="item"><div class="eyebrow fonte">Brasil Inovador</div><h3><a href="https://brasilinovador.com.br/orizon-emite-primeiros-certificados-de-biometano-em-pe-e-amplia-mercado-de-credito-renovavel/">Orizon emite primeiros certificados de biometano em Pernambuco</a></h3><p class="resumo">A usina de biometano da Orizon em Jaboatão dos Guararapes (PE) emitiu seus primeiros Certificados de Garantia de Origem de Biometano (CGOBs). O certificado comprova a origem renovável do gás e pode ser comercializado separadamente da molécula física. Empresas podem usá-lo para abater metas de emissões dos escopos 1 e 2.</p></article><h2 class="secao">Lei Rouanet &amp; Incentivos Culturais</h2><article class="item"><div class="eyebrow fonte">Portal Gerais</div><h3><a href="https://portalgerais.com/editais-pre-carnaval-divinopolis-2027-inscricoes">Divinópolis abre chamamento de patrocinadores para o Pré-Carnaval 2027</a></h3><p class="resumo">A Prefeitura de Divinópolis (MG) publicou cinco editais de chamamento público para o Pré-Carnaval do Divino 2027, incluindo modalidades de patrocínio e uso de espaços comerciais. As inscrições vão até 11 de janeiro, com dúvidas e impugnações até o dia 6. A festa está marcada para 30 de janeiro, na Avenida Paraná.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">TV Sim Brasil</div><h3><a href="https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/22/acucar-sobe-5-60-dezembro-quebra-safra-india">Açúcar acumula alta de 5,6% em dezembro com quebra de safra na Índia</a></h3><p class="resumo">O indicador Cepea/Esalq do açúcar cristal fechou em R$ 139,78 por saca de 50 kg em 18 de dezembro, alta de 5,60% no mês; no dia 21, recuou para R$ 139,20. A produção indiana deve cair cerca de 10%, segundo a consultoria Veeries, o que pode levar o país a importar de 2 a 4 milhões de toneladas. O cenário abre espaço para as exportações brasileiras.</p></article><article class="item"><div class="eyebrow fonte">Times Brasil</div><h3><a href="https://timesbrasil.com.br/brasil/balanca-comercial-superavit-terceira-semana-dezembro-2026/">Exportações da agropecuária recuam 0,8% até a terceira semana de dezembro</a></h3><p class="resumo">Dados da Secex divulgados na segunda-feira (21) mostram que as exportações da agropecuária somaram US$ 3,59 bilhões em dezembro até a terceira semana, queda de 0,8% na comparação anual. O total exportado pelo país cresceu 16,7%, puxado pela indústria extrativa. A balança da terceira semana teve superávit de US$ 1,87 bilhão.</p></article><section class="tarja"><div class="eyebrow tarja-label">Monitoramento</div><h2 class="tarja-titulo">Carteira Ecotransforma</h2><article class="item"><div class="eyebrow fonte">Claudemir Pereira / Paralelo 29</div><h3><a href="https://claudemirpereira.com.br/2026/12/22/agua-conta-da-corsan-vai-ficar-mais-cara-em-sm-e-outras-cidades-para-bancar-obras-contra-as-cheias/">Aegea: Corsan terá taxa extra para obras contra cheias no RS</a></h3><p class="resumo">A agência reguladora gaúcha (Agergs) aprovou bandeiras de resiliência climática que permitirão à Corsan, da Aegea, arrecadar até R$ 200 milhões para proteger sistemas de água e esgoto contra enchentes. A cobrança começa em fevereiro de 2027, dura no máximo 24 meses e isenta famílias da tarifa social. Gancho de FUP: a pauta de resiliência e o custo para o consumidor abrem espaço para propor projetos socioambientais nos municípios atendidos.</p></article><article class="item"><div class="eyebrow fonte">Younik</div><h3><a href="https://younik.com.br/dividendos-da-m-dias-branco-mdia3-em-2027-veja-o-calendario-mensal/">M. Dias Branco aprova calendário de dividendos mensais para 2027</a></h3><p class="resumo">O conselho da M. Dias Branco aprovou em 18 de dezembro um cronograma de 12 pagamentos mensais de R$ 0,03 por ação em 2027. O primeiro está previsto para 29 de janeiro, e um eventual valor residual dependerá dos resultados e dos acionistas. Gancho de FUP: a previsibilidade de distribuição é um sinal de caixa para a conversa sobre o orçamento de incentivos de 2027.</p></article><article class="item"><div class="eyebrow fonte">Jornal Geraes</div><h3><a href="https://jornalgeraes.com.br/samarco-portal-de-carreiras-vagas/">Samarco prevê mais de 700 vagas em 2027 com retomada das operações</a></h3><p class="resumo">A Samarco lançou um novo portal de carreiras e prevê abrir mais de 700 vagas em Minas Gerais e no Espírito Santo em 2027. A mineradora opera hoje com 60% da capacidade instalada e prevê chegar a 100% a partir de 2028. Em 2026, 72,9% das admissões nas principais unidades foram de moradores das localidades vizinhas. Gancho de FUP: a expansão reforça a agenda de relacionamento com as comunidades.</p></article><article class="item"><div class="eyebrow fonte">Brasil Inovador</div><h3><a href="https://brasilinovador.com.br/engie-brasil-reduz-em-55-custo-de-manutencao-eolica-com-tecnologia-autoelevatoria-na-bahia/">Engie Brasil reduz em 55% custo de manutenção em parque eólico na Bahia</a></h3><p class="resumo">A Engie Brasil adotou no conjunto eólico Umburanas (BA) um sistema autoelevatório que dispensa guindastes de grande porte na troca de componentes pesados. O tempo de substituição caiu de 14 para 9 dias por máquina e o custo da intervenção, 55%. A empresa afirma que a técnica também reduz supressão vegetal e emissões.</p></article><article class="item"><div class="eyebrow fonte">CNN Brasil</div><h3><a href="https://www.cnnbrasil.com.br/agro/safra-de-soja-2026-27-avanca-com-boas-condicoes-climaticas-e-pressao-sobre-precos-aponta-rabobank/">Rabobank: plantio de soja chega a 94% e preços recuam em dezembro</a></h3><p class="resumo">Levantamento do Rabobank mostra que 94% da área prevista de soja 2026/27 já foi semeada, em linha com a média de cinco anos. A soja no mercado físico caiu 2% em dezembro ante novembro, e o milho recebido pelo produtor, 3%. O banco aponta chuvas favoráveis na maioria das regiões, com atenção ao déficit hídrico em áreas do Nordeste.</p></article></section>
+<footer><span>Radar Diário</span><span>2026-12-22</span></footer>
+</body></html>
