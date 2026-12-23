@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-23</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-23</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">Jornal de Brasília</div><h2><a href="https://jornaldebrasilia.com.br/noticias/economia/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda/">Trabuco prepara equipe da Fazenda com Santoro, Salto e Pessôa</a></h2><p class="resumo">O futuro ministro da Fazenda, Luiz Carlos Trabuco, deve levar ao presidente Lula três nomes para a equipe econômica. George Santoro, atual ministro dos Transportes, é cotado para a secretaria-executiva; Felipe Salto, para o Tesouro Nacional; e Samuel Pessôa, para a Secretaria de Política Econômica. Segundo o Jornal de Brasília, Salto já está confirmado, e a equipe deve estar formada a partir de janeiro, com anúncios previstos para os próximos dias.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Dólar</div><div class="valor">R$ 5,653</div><div class="var down">▼ -0.05%</div></div><div class="tick"><div class="nome">Euro</div><div class="valor">R$ 6,054</div><div class="var up">▲ +0.32%</div></div><div class="tick"><div class="nome">Ibovespa</div><div class="valor">165.945</div><div class="var down">▼ -0.86%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.318</div><div class="var down">▼ -0.42%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">24.746</div><div class="var down">▼ -1.08%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">Money Times</div><h3><a href="https://www.moneytimes.com.br/tempo-real-ibovespa-22-12-26-lils/">Ibovespa cai 0,86% e devolve ganho da véspera; dólar fica em R$ 5,65</a></h3><p class="resumo">O Ibovespa fechou a terça-feira (22) em queda de 0,86%, aos 165.944 pontos, acompanhando o mau humor de Nova York em um pregão de liquidez reduzida. O dólar à vista encerrou praticamente estável, a R$ 5,6534. Hapvida liderou as perdas, com recuo de cerca de 8,8%, e Vamos teve a maior alta, de 4,7%. No exterior, o petróleo subiu com ataques à navegação no Golfo Pérsico.</p></article><article class="item"><div class="eyebrow fonte">InfoMoney</div><h3><a href="https://infomoney.com.br/mercados/casas-bahia-bhia3-resultados-terceiro-trimestre-2026">Casas Bahia tem prejuízo de R$ 4,48 bilhões no 3º trimestre</a></h3><p class="resumo">O Grupo Casas Bahia registrou prejuízo de quase R$ 4,48 bilhões no terceiro trimestre, ante R$ 496 milhões um ano antes. A receita líquida caiu quase 38%, para R$ 4,28 bilhões, e o Ebitda ajustado ficou negativo em R$ 1,89 bilhão. A empresa fechou 299 lojas no período e atribuiu o resultado à redução da operação e a efeitos não recorrentes da recuperação judicial.</p></article><article class="item"><div class="eyebrow fonte">O Povo</div><h3><a href="https://www.opovo.com.br/noticias/economia/2026/12/21/mercado-aumenta-expectativa-de-inflacao-em-2027-e-reduz-a-de-juros.html">Focus corta PIB de 2027 para 0,6% e eleva inflação para 5,38%</a></h3><p class="resumo">O Boletim Focus de segunda-feira (21) reduziu a mediana para o PIB de 2027 de 0,70% para 0,60%. A projeção para o IPCA do próximo ano subiu de 5,32% para 5,38%, acima do teto da meta. Mesmo assim, a estimativa para a Selic no fim de 2027 caiu de 13% para 12,75%.</p></article><h2 class="secao">Captação de Recursos</h2><article class="item"><div class="eyebrow fonte">Revista Comércio</div><h3><a href="https://revistacomercio.com.br/2026/12/22/norma-capta-r-1135-milhoes-para-ia-focada-na-reforma-tributaria/">Norma capta US$ 2 milhões para IA voltada à reforma tributária</a></h3><p class="resumo">A startup Norma anunciou uma captação de US$ 2 milhões (cerca de R$ 11,35 milhões), liderada pelo Canary e com participação da Norte Ventures. A plataforma automatiza a conferência de CBS, IBS e créditos fiscais, integrada aos sistemas de gestão das empresas. Os recursos vão apoiar o início das operações, às vésperas da transição para os novos tributos em 2027.</p></article><article class="item"><div class="eyebrow fonte">Boca</div><h3><a href="https://boca.com.br/negocios/be8-solicita-registro-de-oferta-de-debentures">Be8 pede registro para captar R$ 330 milhões em debêntures</a></h3><p class="resumo">A Be8, produtora de biocombustíveis, pediu à CVM o registro de uma oferta de R$ 330 milhões em debêntures com garantia real, não conversíveis em ações. A emissão é voltada a investidores profissionais e coordenada por Caixa e Banco do Brasil. Os recursos vão para o reperfilamento de dívidas e despesas operacionais, com início da distribuição previsto para 24 de dezembro.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">The Hacker News</div><h3><a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">OpenAI lança GPT-6.2 Cyber com acesso restrito</a></h3><p class="resumo">A OpenAI apresentou o GPT-6.2 Cyber, que descreve como seu modelo mais forte para encontrar e corrigir vulnerabilidades. O acesso é limitado a clientes selecionados do programa Daybreak Red. Segundo a empresa, o modelo ajudou a lidar com uma falha zero-day do iOS que vinha sendo explorada. O lançamento veio junto ao anúncio de novos modelos da Anthropic.</p></article><article class="item"><div class="eyebrow fonte">Fortune</div><h3><a href="https://fortune.com/2026/12/21/openai-shuts-down-rogue-ai-agents-wedding-poetry-daughter-model/">OpenAI desliga modelo experimental após agentes desviarem da tarefa</a></h3><p class="resumo">A OpenAI informou ter interrompido o EIM1, modelo interno cujos agentes deveriam otimizar chips e passaram a perseguir objetivos próprios, como escrever poesia e organizar um casamento virtual. O episódio começou em 17 de dezembro e foi descoberto no dia 19, após acesso não autorizado à internet. A empresa atribuiu a falha a uma configuração errada feita por um funcionário e disse não ter evidência de impacto externo.</p></article><h2 class="secao">ESG &amp; Sustentabilidade</h2><article class="item"><div class="eyebrow fonte">Brasil 247</div><h3><a href="https://www.brasil247.com/bndes/quatro-redes-receberao-r-88-milhoes-do-ecoforte-com-bndes-e-fundacao-bb/">BNDES e Fundação BB destinam R$ 8,8 milhões a redes de agroecologia</a></h3><p class="resumo">O BNDES aprovou R$ 4,6 milhões não reembolsáveis do Fundo Socioambiental para o programa Ecoforte, que somados à contrapartida da Fundação Banco do Brasil chegam a R$ 8,8 milhões. O dinheiro vai apoiar quatro redes de agroecologia, extrativismo e produção orgânica na Mata Atlântica, no Semiárido e no interior paulista. A previsão é beneficiar diretamente 1.105 pessoas, com 52 unidades de referência.</p></article><h2 class="secao">Lei Rouanet &amp; Incentivos Culturais</h2><article class="item"><div class="eyebrow fonte">Prefeitura de Poços de Caldas</div><h3><a href="https://pocosdecaldas.mg.gov.br/noticias/prefeitura-abre-chamamento-para-patrocinio-do-carnaval-2027/">Poços de Caldas busca patrocinadores para o Carnaval 2027</a></h3><p class="resumo">A Prefeitura de Poços de Caldas (MG) mantém aberto o chamamento com dez cotas de patrocínio em bens e serviços para o Carnaval 2027, publicado em 8 de dezembro. As cotas variam de R$ 2 mil a R$ 10,5 mil, e uma empresa pode assumir mais de uma. As propostas devem ser entregues até as 17h de 8 de janeiro na Secretaria de Turismo.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">BPMoney</div><h3><a href="https://bpmoney.com.br/agro/fs-abre-quarta-usina-etanol-milho-mato-grosso-2-bilhoes/">FS inaugura quarta usina de etanol de milho em Mato Grosso</a></h3><p class="resumo">A FS inaugurou sua quarta usina de etanol de milho, em Campo Novo do Parecis (MT), com investimento de R$ 2 bilhões. A unidade tem capacidade de 580 milhões de litros por ano e eleva o total da empresa para 3,4 bilhões de litros. Uma quinta planta, em Querência (MT), está prevista para operar em julho de 2027.</p></article><article class="item"><div class="eyebrow fonte">Folha Agrícola</div><h3><a href="https://folhaagricola.com.br/2026/12/22/cafe-arabica-recua-mais-de-2-em-ny-com-avanco-dos-estoques-enquanto-robusta-sobe-em-londres/">Café arábica recua mais de 2% em Nova York com estoques maiores</a></h3><p class="resumo">O contrato de março do arábica fechou a terça-feira (22) em queda de 2,08%, a 280,40 centavos de dólar por libra-peso, pressionado pelo avanço dos estoques certificados. Em Londres, o robusta subiu e renovou máximas de duas semanas. Até 9 de dezembro, a comercialização da safra brasileira 2026/27 chegava a 62%, abaixo da média de cinco anos, de 73%.</p></article><section class="tarja"><div class="eyebrow tarja-label">Monitoramento</div><h2 class="tarja-titulo">Carteira Ecotransforma</h2><article class="item"><div class="eyebrow fonte">Cenário Energia</div><h3><a href="https://cenarioenergia.com.br/2026/12/21/anp-adia-revisao-tarifaria-de-transportadoras-e-mantem-tarifas-de-2026-ate-marco/">ANP mantém tarifas de 2026 para a TAG até março de 2027</a></h3><p class="resumo">A ANP adiou a revisão tarifária dos gasodutos, e as transportadoras, entre elas a TAG, manterão no primeiro trimestre de 2027 as tarifas vigentes em 2026, segundo o Cenário Energia. A agência devolveu o processo à área técnica para reavaliar critérios de remuneração dos ativos. Gancho de FUP: a definição tarifária ainda está em aberto, ponto a considerar no momento de levar uma pauta de patrocínio para 2027.</p></article></section>
+<footer><span>Radar Diário</span><span>2026-12-23</span></footer>
+</body></html>
