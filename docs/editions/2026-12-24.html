@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-24</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-24</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">Agência Brasil</div><h2><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda">Trabuco anuncia equipe econômica com Salto no Tesouro e Pessôa na SPE</a></h2><p class="resumo">O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou na quarta-feira (23) a equipe econômica do próximo mandato de Lula. George Santoro assume a Secretaria Executiva; Felipe Salto, o Tesouro Nacional; Samuel Pessôa, a Secretaria de Política Econômica; e Laura Carvalho, a Secretaria de Reformas Econômicas. Robinson Barreirinhas segue na Receita Federal e Anelize Almeida, na Procuradoria da Fazenda. No mesmo dia, o Ibovespa subiu 0,63%, aos 166.987 pontos, e o dólar à vista recuou 0,10%, a R$ 5,6476, segundo o Money Times.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Dólar</div><div class="valor">R$ 5,648</div><div class="var down">▼ -0.10%</div></div><div class="tick"><div class="nome">Euro</div><div class="valor">R$ 6,036</div><div class="var down">▼ -0.44%</div></div><div class="tick"><div class="nome">Ibovespa</div><div class="valor">166.987</div><div class="var up">▲ +0.63%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.378</div><div class="var up">▲ +0.82%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">25.029</div><div class="var up">▲ +1.14%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">Agência Brasil</div><h3><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro">IPCA-15 acelera a 0,67% em dezembro e fecha 2026 em 5,08%</a></h3><p class="resumo">A prévia da inflação oficial subiu 0,67% em dezembro, ante 0,22% em novembro, informou o IBGE na quarta-feira (23). O acumulado do ano ficou em 5,08%, acima do teto de 4,5% da meta do Banco Central. Entre os anos fechados, é o maior resultado desde 2022. Alimentos e bebidas subiram 1,34% e responderam por quase metade do índice do mês.</p></article><article class="item"><div class="eyebrow fonte">Times Brasil | CNBC</div><h3><a href="https://timesbrasil.com.br/brasil/economia-brasileira/petrobras-compra-participacao-da-petronas-na-bacia-de-campos/">Petrobras compra fatia de 50% da Petronas em campos da Bacia de Campos</a></h3><p class="resumo">A Petrobras vai exercer o direito de preferência e adquirir os 50% da Petronas em Tartaruga Verde e Espadarte – Módulo III por US$ 450 milhões, cerca de R$ 2,55 bilhões. Com isso, volta a deter 100% dos ativos, dos quais já é operadora. Os campos produzem cerca de 55 mil barris de petróleo por dia. A conclusão depende de condições contratuais e do aval da ANP.</p></article><article class="item"><div class="eyebrow fonte">Times Brasil | CNBC</div><h3><a href="https://timesbrasil.com.br/empresas-e-negocios/fitch-rebaixa-nota-de-credito-da-csn-e-ve-estrutura-de-capital-insustentavel/">Fitch rebaixa CSN e vê estrutura de capital insustentável</a></h3><p class="resumo">A Fitch cortou na terça-feira (22) a nota de longo prazo da CSN de CCC+ para CCC e reduziu também o rating nacional da CSN Mineração. A agência cita piora operacional, risco de refinanciamento e geração negativa de caixa. As vendas da operação de cimento e da alemã SWT, que somam R$ 16 bilhões, não bastariam para recuperar as finanças do grupo. A Fitch estima dívida líquida de 6,1 vezes o EBITDA ao fim de 2027, ante 5,5 vezes em setembro.</p></article><h2 class="secao">Captação de Recursos</h2><article class="item"><div class="eyebrow fonte">NeoFeed</div><h3><a href="https://neofeed.com.br/negocios/atletico-mineiro-capta-r-450-milhoes-em-fundo-imobiliario-para-refinanciar-dividas-e-estadio/">Atlético Mineiro capta R$ 450 milhões em fundo imobiliário</a></h3><p class="resumo">O clube levantou R$ 450 milhões em operação liquidada na terça-feira (22). Cerca de R$ 200 milhões quitaram os CRIs que financiaram a Arena MRV; o restante vai para dívidas bancárias de curto prazo. O custo cai de CDI mais 5,25% para CDI mais 4,5% ao ano, com prazo de sete anos. O próximo passo é um FIDC de até R$ 200 milhões, previsto para janeiro.</p></article><article class="item"><div class="eyebrow fonte">Brazil Journal</div><h3><a href="https://braziljournal.com/a-la-braciera-quer-escalar-sua-pizza-napolitana-e-a-receita-dessa-rodada">Rede de pizzarias La Braciera recebe R$ 30 milhões da Gran Capital</a></h3><p class="resumo">A La Braciera, de São Paulo, recebeu investimento de R$ 30 milhões da Gran Capital Partners, que fica com participação minoritária. A rede deve fechar o ano com 12 operações próprias e faturamento de R$ 60 milhões. O plano é chegar a 50 lojas e superar R$ 250 milhões de receita em cinco anos.</p></article><article class="item"><div class="eyebrow fonte">Money Times</div><h3><a href="https://www.moneytimes.com.br/iguatemi-igti11-acelera-emissao-de-r-500-milhoes-em-cris-antes-do-fim-da-isencao-rmjk/">Iguatemi capta R$ 500 milhões em CRIs antes do fim da isenção</a></h3><p class="resumo">A operadora de shoppings captou R$ 500 milhões em CRIs em dezembro, a 98,5% do CDI e com vencimento em 2031. Segundo fontes ouvidas pelo Money Times, o cronograma foi acelerado por causa da mudança tributária; a empresa não comenta. A partir de 2027, pessoas físicas pagarão 5% de imposto de renda sobre novos CRIs e CRAs. Papéis emitidos e integralizados até o fim de 2026 seguem isentos.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">Times Brasil | CNBC</div><h3><a href="https://timesbrasil.com.br/mundo/eua-e-china-estendem-tregua-comercial-por-seis-meses-enquanto-trump-avalia-projeto-de-lei-sobre-exportacao-de-chips-de-ia/">EUA e China estendem trégua enquanto Trump avalia lei sobre chips de IA</a></h3><p class="resumo">Os dois países prorrogaram por seis meses, até 10 de julho, a trégua comercial que venceria em 10 de janeiro. Enquanto isso, Donald Trump ainda não decidiu se sanciona a lei, já aprovada pelo Congresso, que limita a venda de chips avançados de IA à China. O texto também pressiona aliados a restringir equipamentos de fabricação de semicondutores. Pequim ameaçou retaliar e alertou para impactos nas cadeias globais.</p></article><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/inteligencia-artificial/sam-altman-quer-que-os-eua-limitem-o-quanto-a-ia-pode-superar-a-inteligencia-humana/">Altman defende agência dos EUA com poder de limitar a inteligência da IA</a></h3><p class="resumo">O CEO da OpenAI, Sam Altman, defendeu na quarta-feira (23) uma agência federal que possa limitar o quanto a IA supera a inteligência humana. Segundo ele, o teto poderia subir conforme a capacidade das pessoas aumentasse. Altman não explicou como essa diferença seria medida. A OpenAI já havia proposto a criação do órgão em 15 de dezembro.</p></article><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/inteligencia-artificial/renner-espelho-digital-ia-roupas/">Renner testa espelho com IA que simula o caimento de roupas</a></h3><p class="resumo">A varejista testou de 21 a 23 de dezembro, na loja do Shopping Eldorado, em São Paulo, um espelho digital que simula roupas no corpo do cliente em tempo real. O equipamento sugere tamanhos e trabalha com cerca de 20 peças. A meta é avaliar se a tecnologia ajuda na decisão de compra e reduz filas nos provadores. A empresa afirma não armazenar as imagens e não anunciou previsão de expansão.</p></article><h2 class="secao">ESG &amp; Sustentabilidade</h2><article class="item"><div class="eyebrow fonte">Brasil 247</div><h3><a href="https://www.brasil247.com/bndes/sugestoes-para-restauracao-na-mata-atlantica-vao-ate-15-de-fevereiro-no-bndes/">BNDES recebe até 15 de fevereiro sugestões para restaurar a Mata Atlântica</a></h3><p class="resumo">O BNDES está com consulta pública aberta sobre critérios técnicos e salvaguardas socioambientais para projetos de restauração na Mata Atlântica. A iniciativa, feita com a B3 e o Instituto Clima e Sociedade, prepara a segunda fase do Pró-Floresta+. O modelo combina financiamento de longo prazo e contratos de compra de créditos de carbono. O banco estuda atrair novos compradores e fazer leilões conjuntos de aquisição.</p></article><article class="item"><div class="eyebrow fonte">Times Brasil | CNBC</div><h3><a href="https://timesbrasil.com.br/brasil/sete-dos-14-estados-avaliados-nao-tem-plano-para-enfrentar-desastres-climaticos-diz-estudo/">Metade dos estados avaliados não tem plano contra desastres climáticos</a></h3><p class="resumo">Sete dos 14 estados avaliados pelo Centro Brasil no Clima não têm plano estadual de defesa civil para apoiar municípios em desastres. Entre os sete que têm, só três disseram orientar as cidades sobre riscos. Santa Catarina teve a melhor nota, 85,5 de 100, e o Amapá a menor, 30,3. Outros 12 estados, entre eles São Paulo, Rio de Janeiro e Bahia, e o Distrito Federal não responderam.</p></article><h2 class="secao">Lei Rouanet &amp; Incentivos Culturais</h2><article class="item"><div class="eyebrow fonte">Prefeitura de Santa Bárbara d&#x27;Oeste</div><h3><a href="https://www.santabarbara.sp.gov.br/portal/noticias/0/3/74270/prefeitura-abre-chamamento-publico-para-patrocinio-de-eventos-culturais-de-2027">Santa Bárbara d&#x27;Oeste (SP) busca patrocinadores para 21 eventos de 2027</a></h3><p class="resumo">A prefeitura abriu chamamento público para patrocínio de 21 eventos culturais de 2027, aberto a pessoas físicas, empresas e entidades. Há cotas de Apoio, Patrocínio, Apresentador, Ativação e Media Partner, com divulgação e ativação de marca nos locais. Cada evento tem prazo próprio: o primeiro é o do Carnaval, em 22 de janeiro. Em 2026, a iniciativa privada investiu R$ 2,6 milhões nos eventos da secretaria.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">CNN Brasil</div><h3><a href="https://www.cnnbrasil.com.br/agro/cafe-arabica-dispara-com/">Café arábica salta 5,4% em Nova York com previsão de seca no Brasil</a></h3><p class="resumo">O arábica fechou a quarta-feira (23) a US$ 2,9545 por libra-peso, depois de tocar a máxima de sete semanas. O sul de Minas Gerais não deve receber muita chuva até pelo menos 4 de janeiro, com temperaturas acima de 33 °C. O calor pode prejudicar a safra na fase de enchimento dos grãos. Operadores também apontaram forte cobertura de posições vendidas por fundos.</p></article><article class="item"><div class="eyebrow fonte">Money Times</div><h3><a href="https://www.moneytimes.com.br/inpasa-liga-motores-de-usina-de-r-24-bilhoes-em-goias-e-amplia-capacidade-de-producao-de-etanol/">Inpasa inicia operação de usina de etanol de R$ 2,4 bilhões em Goiás</a></h3><p class="resumo">A Inpasa começou a operar na quarta-feira (23) sua biorrefinaria de etanol de milho e sorgo em Rio Verde (GO). A unidade pode processar 2 milhões de toneladas de grãos e produzir 1 bilhão de litros de etanol por ano. Terá 420 funcionários fixos. A próxima planta, em Rondonópolis (MT), tem investimento de R$ 2,77 bilhões e inauguração prevista para o primeiro trimestre de 2027.</p></article><section class="tarja"><div class="eyebrow tarja-label">Monitoramento</div><h2 class="tarja-titulo">Carteira Ecotransforma</h2><article class="item"><div class="eyebrow fonte">Estado de Minas</div><h3><a href="https://www.em.com.br/gerais/2026/12/7558583-apos-mariana-mpf-pede-rs508-bi-por-superdosagem-de-quimico-no-rio-doce.html">Samarco: MPF pede R$ 5,08 bilhões em ação sobre químico na água do Rio Doce</a></h3><p class="resumo">O Ministério Público Federal processou a Samarco, quatro prefeituras e três serviços de saneamento por suposta superdosagem do coagulante Tanfloc SG após o rompimento de Fundão. O limite é de 10 mg/L, e perícia em Colatina (ES) apontou aplicações de até 60 mg/L. O valor, por danos morais coletivos, é pedido ao conjunto dos réus, junto com estudos sobre a saúde dos moradores expostos. Para FUP: tema sensível, recomenda cautela na abordagem.</p></article><article class="item"><div class="eyebrow fonte">Bem Paraná</div><h3><a href="https://www.bemparana.com.br/noticias/economia/compagas-anuncia-novo-ceo-para-liderar-proximo-ciclo-de-crescimento/">Compagas terá José Eduardo Moreira como CEO a partir de 4 de janeiro</a></h3><p class="resumo">Moreira deixa a presidência da Necta Gás Natural e sucede Eudis Furtado Filho, que vai comandar a Edge, da Compass. A gestão que termina somou mais de 200 km de novos dutos e projetos de biometano em Londrina e Maringá. A companhia fala em acelerar investimentos e ampliar o acesso ao gás. Gancho de FUP: a troca de comando abre janela para reapresentar a pauta de patrocínio em janeiro.</p></article><article class="item"><div class="eyebrow fonte">Hojemais Três Lagoas</div><h3><a href="https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/reservatorios-proximos-a-tl-operam-perto-do-limite-maximo-em-meio-a-alertas-sobre-efeitos-do-el-nino">CTG Brasil: Jupiá e Ilha Solteira operam perto do limite máximo</a></h3><p class="resumo">Na quarta-feira (23), o reservatório de Jupiá marcava 279,32 metros ao meio-dia, para um máximo de 280 metros. A vazão liberada caiu de 12,5 mil para 10,5 mil m³/s entre a madrugada e o meio-dia. A CTG Brasil pediu cuidado com as margens, que servem de abrigo e berçário para peixes. Gancho de FUP: a empresa está falando de biodiversidade e segurança com as comunidades ribeirinhas.</p></article></section>
+<footer><span>Radar Diário</span><span>2026-12-24</span></footer>
+</body></html>
