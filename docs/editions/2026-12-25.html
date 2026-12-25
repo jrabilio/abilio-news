@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-25</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-25</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">Money Times</div><h2><a href="https://www.moneytimes.com.br/governo-confirma-valor-do-salario-minimo-de-2027/">Decreto fixa salário mínimo de 2027 em R$ 1.743, alta de 7,53%</a></h2><p class="resumo">O governo oficializou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027, por decreto de 23 de dezembro publicado em edição extra do Diário Oficial. O reajuste é de R$ 122, ou 7,53%, sobre o piso atual de R$ 1.621. A conta soma o INPC de 4,89% em 12 meses até novembro e ganho real de 2,5%, o teto permitido pela regra. O valor ficou R$ 2 acima da previsão do projeto de Orçamento de 2027.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Dólar</div><div class="valor">R$ 5,648</div><div class="var down">▼ -0.10%</div></div><div class="tick"><div class="nome">Euro</div><div class="valor">R$ 6,036</div><div class="var down">▼ -0.44%</div></div><div class="tick"><div class="nome">Ibovespa</div><div class="valor">166.987</div><div class="var up">▲ +0.63%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.431</div><div class="var up">▲ +0.71%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">25.187</div><div class="var up">▲ +0.63%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">Money Times</div><h3><a href="https://www.moneytimes.com.br/csn-vende-acoes-da-stahlwerk-thuringen-a-megasa-por-550-milhoes-de-euros/">CSN fecha venda da alemã SWT à espanhola Megasa por 550 milhões de euros</a></h3><p class="resumo">A CSN assinou na quarta-feira (23) o contrato para vender 100% da siderúrgica alemã Stahlwerk Thüringen (SWT) à controladora do grupo espanhol Megasa. O negócio foi avaliado em 550 milhões de euros, valor da firma sujeito a ajustes. A conclusão ainda depende de uma aprovação regulatória. A venda faz parte do programa de desinvestimentos com que a companhia busca ajustar sua estrutura de capital.</p></article><article class="item"><div class="eyebrow fonte">NeoFeed</div><h3><a href="https://neofeed.com.br/negocios/santander-da-largada-a-opa-de-permuta-no-brasil/">Santander lança oferta para trocar ações do Santander Brasil por papéis da matriz</a></h3><p class="resumo">O banco espanhol lançou na quarta-feira (23) a oferta voluntária de permuta das ações e units do Santander Brasil em circulação, cerca de 10% do capital, por BDRs da matriz. A adesão inicial vai até 28 de janeiro de 2027, data do leilão na B3, com mais 30 dias depois disso. Não há percentual mínimo de adesão, e a filial seguirá listada na B3. A liquidez das ações, porém, pode diminuir.</p></article><h2 class="secao">Captação de Recursos</h2><article class="item"><div class="eyebrow fonte">Money Times</div><h3><a href="https://www.moneytimes.com.br/conselho-da-equatorial-aprova-investimento-de-r32-bi-do-itau-em-subsidiaria-de-distribuicao/">Itaú vai investir R$ 3,2 bilhões na Equatorial Distribuição</a></h3><p class="resumo">O conselho da Equatorial aprovou na quarta-feira (23) o acordo pelo qual o Itaú Unibanco investirá R$ 3,2 bilhões na Equatorial Distribuição. O banco, que já é acionista da subsidiária, subscreverá ações preferenciais equivalentes a 14,07% do capital social. A conclusão depende de condições previstas no acordo. A Equatorial também vai transferir à subsidiária sua fatia de 77,4% na Equatorial Alagoas.</p></article><article class="item"><div class="eyebrow fonte">Times Brasil | CNBC</div><h3><a href="https://timesbrasil.com.br/esportes/corinthians-recebe-r-40-milhoes-da-xp-paga-parte-das-dividas-mas-mantem-debitos-em-aberto/">Corinthians recebe R$ 40 milhões da XP para quitar atrasados</a></h3><p class="resumo">O clube recebeu na quinta-feira (24) R$ 40 milhões da XP, em uma antecipação de receitas de direitos de transmissão do Campeonato Brasileiro. O dinheiro pagou a segunda parcela do 13º, fornecedores e parcelas de dívidas tributária e previdenciária. Os direitos de imagem do elenco profissional seguem em atraso. A dívida acumulada do clube é de R$ 2,8 bilhões.</p></article><article class="item"><div class="eyebrow fonte">Brasil 247</div><h3><a href="https://www.brasil247.com/bndes/bndes-aprova-r-50-milhoes-para-modernizar-fabrica-da-baumer-em-sp/">BNDES aprova R$ 50 milhões para modernizar fábrica da Baumer</a></h3><p class="resumo">O BNDES aprovou financiamento de R$ 50 milhões para a Baumer, fabricante de dispositivos médicos de Mogi Mirim (SP). O recurso, do programa BNDES Mais Inovação, vai para digitalização, robotização e novos equipamentos. O projeto abrange as unidades de implantes ortopédicos e de equipamento hospitalar.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">Times Brasil | CNBC</div><h3><a href="https://timesbrasil.com.br/brasil/brasil-cria-instituto-nacional-de-inteligencia-artificial-com-investimento-de-r-120-milhoes-conheca-o-projeto/">Brasil terá instituto nacional de IA no Recife, com R$ 120 milhões iniciais</a></h3><p class="resumo">O Ministério da Ciência, Tecnologia e Inovação lançou, com o Porto Digital, o Instituto Nacional de Inteligência Artificial (INIA), que será instalado no Recife. O investimento inicial de R$ 120 milhões virá do FNDCT, repassado pela Finep. O Porto Digital fará a gestão nos primeiros cinco anos. Entre os temas prioritários estão saúde digital, cibersegurança e computação em nuvem, e a meta é formar 500 profissionais.</p></article><article class="item"><div class="eyebrow fonte">Times Brasil | CNBC</div><h3><a href="https://timesbrasil.com.br/mundo/trump-diz-que-sancionara-projeto-que-restringe-exportacao-de-chips-de-ia/">Trump diz que assinará lei que restringe exportação de chips de IA</a></h3><p class="resumo">O presidente dos EUA afirmou na quinta-feira (24), à NBC News, que não vetará o projeto que amplia os controles sobre a venda de semicondutores a outros países. Ele disse que a lei pode causar muitos problemas, mas que vai assiná-la. O texto passou no Congresso com amplo apoio dos dois partidos, o que tornaria um veto difícil de manter. A China afirmou que a medida prejudica gravemente a relação entre os países.</p></article><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/inteligencia-artificial/openai-mira-varejo-fisico-com-vagas-que-pagam-ate-us-423-mil-diz-site/">OpenAI abre vagas para montar estratégia de varejo físico</a></h3><p class="resumo">A OpenAI publicou duas vagas que indicam planos de criar espaços próprios de demonstração e venda, além de parcerias com varejistas, segundo o Business Insider. O movimento antecede o primeiro dispositivo da empresa, desenvolvido com o designer Jony Ive. O cargo de liderança paga de US$ 381 mil a US$ 423 mil por ano, mais ações. Os anúncios não dizem se as lojas seriam permanentes, e a empresa não comentou.</p></article><h2 class="secao">ESG &amp; Sustentabilidade</h2><article class="item"><div class="eyebrow fonte">Agência Eixos</div><h3><a href="https://eixos.com.br/politica/trabuco-mantem-secretaria-do-mercado-de-carbono-com-cristina-reis/">Fazenda mantém Cristina Reis à frente do mercado de carbono</a></h3><p class="resumo">O futuro ministro Luiz Carlos Trabuco confirmou na quarta-feira (23) a permanência de Cristina Reis na Secretaria Extraordinária do Mercado de Carbono. A primeira etapa do mercado regulado começa em 2027, em setores como siderurgia, cimento, petróleo e gás, mineração, papel e celulose e vidro. Empresas que emitem a partir de 10 mil toneladas de CO2 equivalente por ano terão de medir e relatar suas emissões. A secretaria espera concluir a regulamentação do sistema no próximo ano.</p></article><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/esg/governo-apresenta-plano-de-combate-ao-calor-extremo-no-brasil-veja-medidas/">Governo apresenta plano nacional contra o calor extremo</a></h3><p class="resumo">O Ministério do Meio Ambiente apresentou na quarta-feira (23) um plano com medidas previstas, em sua maioria, até 2035. Ele inclui arborização urbana, adaptação de escolas e unidades de saúde e protocolos de emergência para ondas de calor. A média anual de dias com ondas de calor passou de sete, entre 1961 e 1990, para 52 na década de 2010. As prefeituras receberão guias de zoneamento ambiental e de plantio de árvores.</p></article><h2 class="secao">Lei Rouanet &amp; Incentivos Culturais</h2><article class="item"><div class="eyebrow fonte">Diário do Rio</div><h3><a href="https://diariodorio.com/politica/2026/12/23/governo-do-rj-cria-sistema-de-pontuacao-para-distribuir-patrocinios-a-eventos.html">Rio de Janeiro cria nota mínima para patrocínio estadual a eventos</a></h3><p class="resumo">A Secretaria de Turismo do RJ passará a avaliar pedidos de patrocínio por 12 critérios, com mínimo de 60 em 100 pontos para disputar recursos. O valor máximo de cada edital exigirá nota a partir de 90. A Resolução 292/2026, publicada em 18 de dezembro, prevê seleção por chamamento público e limita o apoio a um por organizador ao ano. As propostas devem ser entregues ao menos 60 dias antes do evento.</p></article><article class="item"><div class="eyebrow fonte">Jornal do Comércio</div><h3><a href="https://www.jornaldocomercio.com/galeria-de-videos/2026/12/1275099-em-35-anos-lei-rouanet-ja-movimentou-rs-369-bilhoes-em-projetos-culturais.html">Lei Rouanet completa 35 anos com R$ 36,9 bilhões movimentados</a></h3><p class="resumo">Sancionada em 23 de dezembro de 1991, a Lei Rouanet completou 35 anos na quarta-feira. Desde 1992, o mecanismo movimentou R$ 36,9 bilhões em projetos culturais, segundo o Jornal do Comércio. Só em 2025, a captação foi de R$ 3,4 bilhões.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">CNN Brasil</div><h3><a href="https://www.cnnbrasil.com.br/agro/ministeria-da-agricultura-conclui-erradicacao-da-doenca-de-newcastle-em-santa-catarina/">Ministério encerra ações contra doença de Newcastle em Santa Catarina</a></h3><p class="resumo">O Ministério da Agricultura encerrou na quarta-feira (23) as medidas contra os cinco focos da doença em criações comerciais de perus, identificados entre outubro e novembro. Foram 3.811 inspeções e mais de 270 amostras analisadas, sem sinal de disseminação. O ministério comunicará o fim do evento à Organização Mundial de Saúde Animal e aos importadores. O passo é necessário para retomar as vendas a mercados que impuseram restrições.</p></article><article class="item"><div class="eyebrow fonte">Brazil Journal</div><h3><a href="https://braziljournal.com/exclusivo-inpasa-vai-investir-r-800-milhoes-em-expansao-de-usina-da-bahia">Inpasa vai investir R$ 800 milhões para dobrar usina na Bahia</a></h3><p class="resumo">O conselho da Inpasa aprovou na terça-feira (22) a expansão da usina de etanol de milho de Luís Eduardo Magalhães (BA), segundo o Brazil Journal. A capacidade atual, de 470 milhões de litros por ano, deve dobrar. As obras devem começar em março, e a segunda linha, operar em outubro. O investimento de R$ 800 milhões foi informado por uma fonte próxima à companhia.</p></article><section class="tarja"><div class="eyebrow tarja-label">Monitoramento</div><h2 class="tarja-titulo">Carteira Ecotransforma</h2><article class="item"><div class="eyebrow fonte">Brasil 247</div><h3><a href="https://www.brasil247.com/bndes/cinco-instituicoes-sao-classificadas-para-restauracao-no-rio-doce-pelo-bndes/">Samarco: BNDES classifica cinco entidades para restaurar a Bacia do Rio Doce</a></h3><p class="resumo">O BNDES divulgou o resultado do edital Restaura Rio Doce, de até R$ 618,75 milhões, para recuperar 12,5 mil hectares em Minas Gerais e no Espírito Santo. Nacab, Ciaat, Instituto Terra, IPÊ e CFFV ficaram em primeiro lugar, e a contratação ainda depende de análise do banco. O dinheiro vem do Fundo Rio Doce, criado no acordo que prevê R$ 100 bilhões da Samarco em 20 anos. Gancho de FUP: as entidades farão chamadas públicas para escolher organizações executoras, o que abre espaço para projetos socioambientais na região.</p></article><article class="item"><div class="eyebrow fonte">O Tempo</div><h3><a href="https://www.otempo.com.br/minas-sa/2026/12/24/grupo-sada-e-localiza-miram-crescimento-ate-2027">Grupo Sada coloca em operação usina de etanol de milho em Goiás</a></h3><p class="resumo">A nova planta do Grupo Sada em Montes Claros de Goiás (GO) já está em operação, segundo a coluna Minas S/A. Em plena capacidade, produzirá cerca de 300 milhões de litros de etanol por ano. Com a unidade de Jaíba (MG), o investimento passa de R$ 1 bilhão. O jornal O Tempo pertence ao próprio grupo. Gancho de FUP: a expansão para 2027 é um bom motivo para retomar a conversa sobre projetos em Goiás e no Norte de Minas.</p></article><article class="item"><div class="eyebrow fonte">Almeida News</div><h3><a href="https://www.almeidanews.com.br/noticia/aegea-mt-alcanca-mais-de-20-mil-pessoas-com-iniciativas-sociais-em-2026-e-fortalece-atuacao-nas-comunidades">Aegea faz balanço social em Mato Grosso e quer ampliar ações em 2027</a></h3><p class="resumo">As concessionárias da Aegea em Mato Grosso somaram 20.535 resultados em programas sociais em 2026, número que reúne indicadores diferentes. O maior deles é o Saúde Nota 10, com 13.372 alunos. A empresa opera 23 concessões no estado, além de Novo Progresso (PA). Gancho de FUP: a coordenação de Responsabilidade Social fala em ampliar o alcance em 2027, e a educação foi a frente de maior público.</p></article><article class="item"><div class="eyebrow fonte">Times Brasil | CNBC</div><h3><a href="https://timesbrasil.com.br/brasil/aeroporto-de-guarulhos-registra-200-voos-atrasados-na-vespera-de-natal/">GRU Airport: véspera de Natal tem mais de 200 voos atrasados em Guarulhos</a></h3><p class="resumo">O aeroporto registrava 204 atrasos e seis cancelamentos na tarde de quinta-feira (24), segundo o Flightradar24. O mau tempo da noite anterior afetou ao menos 19 voos, de acordo com a concessionária. Houve filas e tumulto, e a Polícia Federal foi acionada. Para FUP: vale esperar o fim da alta temporada antes de procurar a empresa.</p></article></section>
+<footer><span>Radar Diário</span><span>2026-12-25</span></footer>
+</body></html>
