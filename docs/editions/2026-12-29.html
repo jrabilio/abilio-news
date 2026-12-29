@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-29</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-29</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">Mercado&amp;Consumo</div><h2><a href="https://mercadoeconsumo.com.br/28/12/2026/noticias/magalu-negocia-venda-de-participacao-minoritaria-a-grupo-chines-diz-jornal-acoes-sobem/">JD.com negocia fatia minoritária no Magazine Luiza, e ações disparam</a></h2><p class="resumo">A chinesa JD.com negocia a compra de uma participação minoritária no Magazine Luiza, segundo reportagem do Valor Econômico publicada na segunda-feira (28). O Magalu informou que não vai se manifestar, e não há percentual nem valor divulgados. A conversa surge menos de um mês após a assembleia que retirou a poison pill, cláusula que exigia oferta pública de quem atingisse 20% do capital. As ações da varejista fecharam o dia em alta de 12,39%, a R$ 10,07, segundo a Exame.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Dólar</div><div class="valor">R$ 5,680</div><div class="var up">▲ +0.56%</div></div><div class="tick"><div class="nome">Euro</div><div class="valor">R$ 6,061</div><div class="var up">▲ +0.31%</div></div><div class="tick"><div class="nome">Ibovespa</div><div class="valor">166.997</div><div class="var up">▲ +0.01%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.419</div><div class="var down">▼ -0.16%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">25.091</div><div class="var down">▼ -0.38%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/invest/mercados/ibovespa-hoje-28-12-2026/">Ibovespa fecha estável com tensão entre EUA e Cuba; dólar vai a R$ 5,68</a></h3><p class="resumo">O Ibovespa fechou a segunda-feira (28) em leve alta de 0,01%, aos 166.996,88 pontos, com volume reduzido de R$ 12,6 bilhões. O pregão refletiu a tensão geopolítica após o ataque dos EUA a Havana e a cautela dos últimos dias do ano. O dólar à vista terminou cotado a cerca de R$ 5,68. Entre os destaques, Magazine Luiza liderou as altas, enquanto Natura e Hapvida ficaram entre as maiores quedas.</p></article><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/economia/boletim-focus-mercado-eleva-previsao-de-inflacao-de-2026-para-521/">Último Focus do ano eleva IPCA de 2026 para 5,21%</a></h3><p class="resumo">No último Boletim Focus de 2026, a projeção para o IPCA do ano passou de 5,20% para 5,21%, acima do teto da meta, de 4,50%. A estimativa de crescimento do PIB recuou de 1,69% para 1,67%, e a de 2027 ficou em 0,60%. Para o fim de 2027, o mercado espera Selic em 12,75% e dólar a R$ 5,55. A inflação projetada para 2027 permaneceu em 5,38%.</p></article><h2 class="secao">Captação de Recursos</h2><article class="item"><div class="eyebrow fonte">NeoFeed</div><h3><a href="https://neofeed.com.br/startups/fersen-lambranho-e-denis-minev-apostaram-na-deep-tech-brasileira-o-vc-agora-confirma-a-tese/">Biotech Peptidus capta US$ 1,5 milhão para tratar doenças em animais</a></h3><p class="resumo">A Peptidus levantou US$ 1,5 milhão em rodada seed, com participação de SP Ventures, The Ganesha Labs, Air Capital e Emerge. A biotech usa inteligência artificial para desenvolver peptídeos contra doenças em animais, e seu primeiro produto é um antimicrobiano para mastite bovina. A empresa pretende licenciar a propriedade intelectual a companhias de saúde animal. A Emerge, que ajudou a estruturá-la, planeja um fundo de cerca de US$ 15 milhões para deep techs.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">Resultsense</div><h3><a href="https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/">China começa a analisar sua primeira lei nacional de inteligência artificial</a></h3><p class="resumo">O projeto de lei de inteligência artificial da China passou pela primeira leitura no Comitê Permanente do Congresso Nacional do Povo na segunda-feira (28). O texto tem 81 artigos em seis capítulos e propõe regulação graduada por categorias, além de responsabilização quando obrigações de segurança não forem cumpridas. Também prevê um mecanismo nacional de coordenação e a avaliação do impacto social da tecnologia. Não há data para a publicação da íntegra nem definição de quantas leituras ainda haverá.</p></article><article class="item"><div class="eyebrow fonte">CNBC</div><h3><a href="https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html">Trump deixará virar lei restrição à exportação de chips de IA para a China</a></h3><p class="resumo">Donald Trump afirmou que não vai assinar o projeto que endurece o controle de exportação de chips avançados de IA, mas deixará que ele se torne lei. O texto proíbe a venda dos chips Blackwell, da Nvidia, à China, exige verificação de localização dos equipamentos e eleva penalidades. O presidente disse que a medida é desnecessária e prejudica a relação com Pequim. O Ministério do Comércio chinês ameaçou retaliar.</p></article><article class="item"><div class="eyebrow fonte">Latin Times</div><h3><a href="https://www.latintimes.com/google-gemini-cryptography-safeguards-carbon-neon-603525">Google DeepMind bloqueia uso do Gemini para quebrar criptografia</a></h3><p class="resumo">O Google DeepMind começou a aplicar salvaguardas nos modelos Gemini Carbon e Neon para impedir que ajudem a quebrar esquemas de criptografia amplamente usados. Segundo a cobertura, trabalhos defensivos, como a migração para criptografia pós-quântica e revisões de segurança, continuam permitidos. A empresa pretende incluir a proibição de forma explícita em sua política de uso. O próprio laboratório reconhece que os filtros podem gerar recusas desnecessárias a usuários legítimos.</p></article><h2 class="secao">Lei Rouanet &amp; Incentivos Culturais</h2><article class="item"><div class="eyebrow fonte">A Crítica de Campo Grande</div><h3><a href="https://acritica.net/noticias/carnaval-de-corumba-abre-cotas-de-patrocinio-a-partir-de-r-5-mil/">Corumbá abre cotas de patrocínio para o Carnaval 2027, até 13 de janeiro</a></h3><p class="resumo">A Prefeitura de Corumbá (MS) abriu na segunda-feira (28) chamamento público para patrocínio do Carnaval 2027. São cinco modalidades: Diamante, a partir de R$ 1 milhão; Rubi, a partir de R$ 300 mil; e Ouro, Prata e Bronze, de R$ 5 mil a R$ 50 mil. Até quatro empresas podem apresentar proposta conjunta. O prazo termina às 13h30 de 13 de janeiro.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">Portal do Agronegócio</div><h3><a href="https://www.portaldoagronegocio.com.br/agricultura/milho-e-sorgo/noticias/milho-encerra-2026-sob-pressao-de-safra-recorde-queda-em-chicago-e-precos-de-r-55-a-r-63-por-saca-no-sul">Milho encerra 2026 pressionado por safra recorde e queda em Chicago</a></h3><p class="resumo">A Conab estima produção recorde de 144,5 milhões de toneladas de milho na safra 2025/26, alta de 2,4% sobre o ciclo anterior. Na segunda-feira (28), o contrato de março de 2027 em Chicago recuava 0,90% no início do pregão. No Sul, a saca era negociada entre R$ 55 e R$ 63. Do lado da demanda, o consumo pelas usinas de etanol cresceu 21,7% de janeiro a outubro, enquanto as exportações caíram 7,4% até novembro.</p></article><article class="item"><div class="eyebrow fonte">Floresta Notícias</div><h3><a href="https://www.florestanoticias.com/2026/12/28/bndes-aprova-r-40-milhoes-para-tecnologias-que-prometem-reduzir-perdas-no-campo/">BNDES aprova R$ 40,4 milhões para implementos de café, amendoim e feijão</a></h3><p class="resumo">O BNDES aprovou R$ 40,42 milhões para a fabricante Indústrias Colombo desenvolver quatro novos implementos agrícolas, três deles voltados ao café. O objetivo é reduzir perdas na lavoura e padronizar operações. O recurso, do programa BNDES Mais Inovação, cobre estudos, protótipos, testes de validação e lote piloto. O projeto deve resultar em três pedidos de patente.</p></article><section class="tarja"><div class="eyebrow tarja-label">Monitoramento</div><h2 class="tarja-titulo">Carteira Ecotransforma</h2><article class="item"><div class="eyebrow fonte">A Crítica de Campo Grande</div><h3><a href="https://acritica.net/meio-ambiente/obras-de-esgoto-15-cidades-ms-2027/">Aegea prevê R$ 103,9 milhões em esgoto em 15 cidades de Mato Grosso do Sul em 2027</a></h3><p class="resumo">A Ambiental MS Pantanal, do grupo Aegea, prevê investir R$ 103,9 milhões em obras de esgoto em 15 cidades do interior sul-mato-grossense em 2027, entre elas Bonito, Naviraí e Paranaíba. Desde 2021, os investimentos da parceria público-privada com a Sanesul se aproximam de R$ 1 bilhão. Gancho de FUP: expansão com forte apelo socioambiental pode abrir conversa sobre projetos culturais e sociais nos municípios atendidos.</p></article></section>
+<footer><span>Radar Diário</span><span>2026-12-29</span></footer>
+</body></html>
