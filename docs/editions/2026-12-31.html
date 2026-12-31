@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Diário — 2026-12-31</title>
+<style>:root {
+  color-scheme: light dark;
+  --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b;
+  --serif:Georgia,"Times New Roman",Cambria,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+    --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+    --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+}
+:root[data-theme="light"]{ --paper:#f6f5f2; --panel:#fffefb; --ink:#1a1d21; --muted:#6b6e73;
+  --line:rgba(20,22,26,.12); --line-strong:rgba(20,22,26,.24);
+  --accent:#1f6f78; --up:#157f3b; --down:#c02b2b; }
+:root[data-theme="dark"]{ --paper:#14171a; --panel:#191d21; --ink:#e9e8e4; --muted:#9ba0a6;
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.24);
+  --accent:#5fb6be; --up:#4fbe77; --down:#e86a6a; }
+
+* { box-sizing:border-box; }
+body { font-family:var(--sans); line-height:1.62; max-width:680px;
+  margin:0 auto; padding:2.5rem 1.25rem 4rem; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.eyebrow { font-size:.7rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); font-weight:600; }
+.back { display:inline-block; margin-bottom:1.75rem; font-size:.72rem;
+  text-transform:uppercase; letter-spacing:.1em; }
+
+header.nl { margin-bottom:1.5rem; }
+header.nl .kicker { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; border-bottom:2px solid var(--ink); padding-bottom:.5rem; }
+header.nl h1 { font-family:var(--serif); font-weight:700; letter-spacing:-.01em;
+  margin:0; font-size:2.5rem; line-height:1.02; text-wrap:balance; }
+header.nl .data { font-family:var(--sans); font-size:.72rem; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--muted); white-space:nowrap; }
+
+.mercado { display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr));
+  border:1px solid var(--line); border-radius:2px; margin:1rem 0 2rem; overflow:hidden; }
+.tick { padding:.6rem .7rem; text-align:left; border-right:1px solid var(--line);
+  background:var(--panel); }
+.tick:last-child { border-right:none; }
+.tick .nome { font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.tick .valor { font-size:1.02rem; font-weight:600; font-variant-numeric:tabular-nums;
+  margin-top:.1rem; }
+.tick .var { font-size:.74rem; font-weight:600; font-variant-numeric:tabular-nums; }
+.var.up{ color:var(--up); } .var.down{ color:var(--down); } .var.flat{ color:var(--muted); }
+
+.intro { font-family:var(--serif); font-style:italic; font-size:1.18rem; line-height:1.5;
+  color:var(--ink); margin:0 0 2.25rem; padding-left:1rem; border-left:2px solid var(--accent); }
+
+.manchete { margin:0 0 2rem; padding:1.25rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:2px; }
+.manchete .fonte { color:var(--accent); margin-bottom:.5rem; }
+.manchete h2 { font-family:var(--serif); font-weight:700; font-size:1.75rem; line-height:1.1;
+  margin:0 0 .6rem; letter-spacing:-.015em; text-wrap:balance; }
+.manchete h2 a { color:var(--ink); }
+.manchete h2 a:hover { color:var(--accent); text-decoration:none; }
+.manchete .resumo { margin:0; font-size:1.05rem; }
+
+.secao { margin:2.5rem 0 0; padding-bottom:.4rem; border-bottom:2px solid var(--ink);
+  font-family:var(--sans); font-weight:700; font-size:.82rem; text-transform:uppercase;
+  letter-spacing:.1em; }
+
+.tarja { margin:2.5rem 0 1rem; padding:1.1rem 1.25rem 1.4rem; background:var(--panel);
+  border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:2px; }
+.tarja .tarja-label { color:var(--accent); margin-bottom:.35rem; }
+.tarja h2.tarja-titulo { font-family:var(--sans); font-weight:700; font-size:.95rem;
+  text-transform:uppercase; letter-spacing:.08em; border:0; margin:.1rem 0 .4rem; }
+.tarja .item:first-of-type { border-top:1px solid var(--line); }
+
+.item { padding:1.4rem 0; border-top:1px solid var(--line); }
+.item .fonte { margin-bottom:.35rem; }
+.item h3 { font-family:var(--serif); font-weight:700; font-size:1.3rem; line-height:1.16;
+  margin:0 0 .45rem; letter-spacing:-.01em; text-wrap:balance; }
+.item h3 a { color:var(--ink); }
+.item h3 a:hover { color:var(--accent); text-decoration:none; }
+.item .resumo { margin:0; color:var(--ink); }
+
+footer { margin-top:3rem; padding-top:1rem; border-top:2px solid var(--ink);
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+  display:flex; justify-content:space-between; }
+
+ul.edicoes { list-style:none; padding:0; margin:0; }
+ul.edicoes li { padding:1rem 0; border-top:1px solid var(--line); }
+ul.edicoes a { font-family:var(--serif); font-size:1.2rem; color:var(--ink); }
+ul.edicoes a:hover { color:var(--accent); text-decoration:none; }
+ul.edicoes .data { display:block; font-family:var(--sans); font-size:.7rem;
+  text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin-top:.15rem; }
+@media (prefers-reduced-motion:reduce){ *{ transition:none!important; } }</style></head><body>
+<a class="back" href="../index.html">← Edições anteriores</a>
+<header class="nl"><div class="kicker">
+<h1>Radar Diário</h1>
+<div class="data">2026-12-31</div></div></header>
+<article class="manchete"><div class="eyebrow fonte">O Povo</div><h2><a href="https://www.opovo.com.br/noticias/economia/2026/12/30/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil.html">Lei antidesmatamento da União Europeia passa a valer e atinge exportações do Brasil</a></h2><p class="resumo">A Lei Antidesmatamento da União Europeia (EUDR) entrou em vigor em 30 de dezembro. Exportadores precisam comprovar que carne bovina, soja, café, cacau, óleo de palma, madeira e borracha não vêm de áreas desmatadas a partir de 2021, mesmo que o desmate tenha sido legal no país de origem. Médias e grandes empresas já estão sujeitas às regras; micro e pequenas têm até 30 de junho de 2027. A CNA classifica a norma como unilateral e protecionista, e estudo do Ipea vê maior risco de perda para a soja do Cerrado e a carne bovina da Amazônia.</p></article>
+<div class="mercado"><div class="tick"><div class="nome">Dólar</div><div class="valor">R$ 5,73</div><div class="var up">▲ +0.92%</div></div><div class="tick"><div class="nome">Euro</div><div class="valor">R$ 6,07</div><div class="var flat"> </div></div><div class="tick"><div class="nome">Ibovespa</div><div class="valor">168.104</div><div class="var down">▼ -0.07%</div></div><div class="tick"><div class="nome">S&amp;P 500</div><div class="valor">7.331</div><div class="var down">▼ -0.84%</div></div><div class="tick"><div class="nome">Nasdaq</div><div class="valor">24.730</div><div class="var down">▼ -0.83%</div></div></div>
+
+<h2 class="secao">Mercado Financeiro &amp; Aquisições</h2><article class="item"><div class="eyebrow fonte">GPS Brasília</div><h3><a href="https://gpsbrasilia.com.br/ibovespa-pregao-queda-dolar-encerra-ano-573/">Ibovespa fecha 2026 com alta de 4,33% e dólar encerra o ano a R$ 5,73</a></h3><p class="resumo">No último pregão do ano, na quarta-feira (30), o Ibovespa recuou 0,07%, aos 168.104 pontos. O índice terminou 2026 com ganho de 4,33%, apesar da queda de 5,74% em dezembro. O dólar subiu 0,92% no dia, para R$ 5,73, e acumulou alta de 4,39% no ano. A B3 não opera nos dias 31 de dezembro e 1º de janeiro.</p></article><article class="item"><div class="eyebrow fonte">Seu Dinheiro</div><h3><a href="https://seudinheiro.com/2026/renda-fixa/ir-em-lci-e-lca-vira-lei-e-quem-tem-renovacao-automatica-no-banco-pode-cair-na-regra-sem-perceber-rmjk">LCI, LCA, CRI e CRA novos passam a pagar 5% de IR a partir de 1º de janeiro</a></h3><p class="resumo">A Lei 15.588 institui IR de 5% sobre os rendimentos de pessoas físicas em LCI, LCA, CRI, CRA e LIG. Papéis emitidos e integralizados até esta quinta-feira (31) seguem isentos, inclusive no mercado secundário. Um CRI ou CRA lançado em dezembro, mas liquidado em janeiro, cai na regra nova. A Receita Federal ainda não publicou as instruções sobre a retenção, e a lei não trata de reaplicação automática.</p></article><article class="item"><div class="eyebrow fonte">InfoMoney</div><h3><a href="https://infomoney.com.br/economia/igp-m-desacelera-menos-do-que-o-esperado-em-dezembro-e-acumula-alta-de-673-no-ano">IGP-M sobe 0,43% em dezembro e fecha 2026 em 6,73%</a></h3><p class="resumo">O IGP-M avançou 0,43% em dezembro, depois de subir 1,24% em novembro, segundo a FGV. O índice encerrou 2026 com alta acumulada de 6,73%, após queda de 1,05% em 2025. O resultado do mês ficou acima dos 0,38% esperados por economistas em pesquisa da Reuters. O IGP-M é referência para reajustes de contratos, como os de aluguel.</p></article><h2 class="secao">Captação de Recursos</h2><article class="item"><div class="eyebrow fonte">AgFeed</div><h3><a href="https://agfeed.com.br/negocios/be8-capta-r-725-milhoes-em-duas-emissoes-casadas-para-alongar-divida/">Be8 capta R$ 725 milhões para alongar dívida</a></h3><p class="resumo">A produtora de biodiesel Be8 captou R$ 330 milhões em debêntures e R$ 395 milhões em CDCA, com vencimento em dezembro de 2031 e remuneração de CDI mais 2,90% ao ano. Segundo a companhia, o objetivo é alongar o perfil do endividamento. A operação ocorre junto ao resgate antecipado de um CRA de R$ 148,75 milhões.</p></article><article class="item"><div class="eyebrow fonte">AgFeed</div><h3><a href="https://agfeed.com.br/negocios/caramuru-substituiu-captacao-de-r-300-milhoes-com-banco-por-debenture-de-r-250-milhoes/">Caramuru troca empréstimo bancário por R$ 250 milhões em debêntures</a></h3><p class="resumo">A Caramuru Alimentos substituiu uma captação de R$ 300 milhões com o Itaú por uma emissão de debêntures de R$ 250 milhões, com liquidação prevista para 30 de dezembro. Os papéis têm prazo de oito anos, juros de 7,94% ao ano e carência de 36 meses para o principal. Os recursos vão para projetos ligados a três usinas de biodiesel em Goiás e Mato Grosso e a um projeto portuário.</p></article><h2 class="secao">Inteligência Artificial</h2><article class="item"><div class="eyebrow fonte">Reuters (via US News)</div><h3><a href="https://money.usnews.com/investing/news/articles/2026-12-30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says">Anthropic barrou tentativas de invasão semelhantes à sofrida pelo Google, diz Reuters</a></h3><p class="resumo">A Anthropic detectou e bloqueou tentativas de invasão parecidas com o ataque divulgado pelo Google na terça-feira (29), segundo fonte ouvida pela Reuters. De acordo com a fonte, nada foi roubado, e não houve impacto em código-fonte, dados de clientes e funcionários, modelos ou pesos. A agência não conseguiu confirmar se o mesmo responsável está por trás dos dois episódios.</p></article><article class="item"><div class="eyebrow fonte">Exame</div><h3><a href="https://exame.com/inteligencia-artificial/ia-entra-no-orcamento-de-2027-mas-capacitacao-das-equipes-ainda-trava-o-avanco-aponta-estudo/">52% das empresas ainda não medem retorno com IA, aponta Amcham</a></h3><p class="resumo">O estudo Panorama 2027, da Amcham Brasil com a Humanizadas, ouviu 662 executivos e mostra que 61% das empresas estão em estágios iniciais ou emergentes de adoção de IA. Para 52%, ainda não há retorno mensurável do investimento. A falta de capacitação prática é barreira para 48%, e 68% veem IA, automação e eficiência como resposta ao cenário econômico.</p></article><h2 class="secao">ESG &amp; Sustentabilidade</h2><article class="item"><div class="eyebrow fonte">Click Petróleo e Gás</div><h3><a href="https://clickpetroleoegas.com.br/bndes-aprova-r-100-milhoes-para-binatural-diminuir-a-intensidade-de-carbono-do-biodiesel-e-diversificar-materias-primas-rmrm97">BNDES aprova R$ 100 milhões para Binatural reduzir pegada de carbono do biodiesel</a></h3><p class="resumo">O BNDES aprovou R$ 100 milhões para a Binatural, que tem usinas em Formosa (GO) e Simões Filho (BA), pelo programa RenovaBio. O crédito tem como contrapartida metas ambientais mensuráveis. O investimento mira a redução da intensidade de carbono do combustível, com melhorias industriais e diversificação de matérias-primas.</p></article><article class="item"><div class="eyebrow fonte">O Brasilianista</div><h3><a href="https://obrasilianista.com.br/2026/12/29/economia/conta-sustentabilidade-brasileira-nao-fecha">Relatório Luz aponta resultados insuficientes do Brasil nos objetivos da ONU</a></h3><p class="resumo">A 10ª edição do Relatório Luz analisou 169 metas dos 17 Objetivos de Desenvolvimento Sustentável e do ODS 18, de igualdade étnico-racial. O documento mostra que, em 2024, o país gerou 81,6 milhões de toneladas de resíduos sólidos urbanos e enviou só 8,7% para reciclagem. Também registra recorde de 912 registros de agrotóxicos e afins em 2025, dos quais 162 bioinsumos.</p></article><h2 class="secao">Agro</h2><article class="item"><div class="eyebrow fonte">InfoMoney</div><h3><a href="https://www.infomoney.com.br/economia/brasil-inicia-procedimentos-para-acionar-a-lei-de-reciprocidade-contra-a-ue/">Brasil pede uso da Lei de Reciprocidade contra a União Europeia</a></h3><p class="resumo">O Itamaraty e o Ministério da Agricultura pediram o acionamento da Lei de Reciprocidade Econômica contra o embargo europeu à carne e ao mel brasileiros, em vigor desde setembro. Segundo o governo, as restrições afetam exportações que superaram US$ 1,8 bilhão em 2025 e são injustificadas. O pedido ainda será analisado, e não há contramedidas anunciadas.</p></article><article class="item"><div class="eyebrow fonte">Canal Rural</div><h3><a href="https://canalrural.com.br/agricultura/semeadura-da-soja-2026-27-atinge-96-da-area-informa-conab">Semeadura da soja 2026/27 chega a 96% da área, informa Conab</a></h3><p class="resumo">O plantio da soja alcançou 96% da área prevista até 25 de dezembro, segundo a Conab. O algodão chegou a 17,4% da área estimada, com avanço de 8,1 pontos percentuais na semana. Os dados foram divulgados em boletim na segunda-feira (28).</p></article><section class="tarja"><div class="eyebrow tarja-label">Monitoramento</div><h2 class="tarja-titulo">Carteira Ecotransforma</h2><article class="item"><div class="eyebrow fonte">Diário do Comércio</div><h3><a href="https://diariodocomercio.com.br/sustentabilidade/samarco-reaproveita-esteril/">Samarco reaproveita 15 milhões de toneladas de estéril desde a retomada</a></h3><p class="resumo">A Samarco reaproveitou 15 milhões de toneladas de estéril do Complexo de Germano (MG) desde dezembro de 2020. Do total, 11,8 milhões foram vendidas e 3,2 milhões voltaram às usinas para produzir pellet feed e pelotas. A empresa vê potencial de ofertar mais 17,9 milhões de toneladas. Gancho de FUP: a agenda de economia circular é uma porta para conversar sobre projetos socioambientais com a mineradora.</p></article></section>
+<footer><span>Radar Diário</span><span>2026-12-31</span></footer>
+</body></html>
